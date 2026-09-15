@@ -1,13 +1,13 @@
 [
   {
     "environment": "All Environments",
-    "cover_pct": 96.93,
-    "reach": 53883590
+    "cover_pct": 96.94,
+    "reach": 53891802
   },
   {
     "environment": "Roadside (Inventory with a vehicular audience)",
-    "cover_pct": 95.72,
-    "reach": 53210558
+    "cover_pct": 95.84,
+    "reach": 53275878
   },
   {
     "environment": "Bus (Bus exterior)",
@@ -16,8 +16,8 @@
   },
   {
     "environment": "Supermarket (exterior)",
-    "cover_pct": 25.64,
-    "reach": 14253173
+    "cover_pct": 25.85,
+    "reach": 14369185
   },
   {
     "environment": "Taxi (Taxi exteriors)",
@@ -27,27 +27,27 @@
   {
     "environment": "Rail Station",
     "cover_pct": 10.73,
-    "reach": 5963174
+    "reach": 5964499
   },
   {
     "environment": "Shopping centres (interior)",
-    "cover_pct": 10.71,
-    "reach": 5952902
+    "cover_pct": 10.58,
+    "reach": 5883552
   },
   {
     "environment": "Underground station",
     "cover_pct": 6.62,
-    "reach": 3680871
-  },
-  {
-    "environment": "Shopping centre (exterior)",
-    "cover_pct": 6.58,
-    "reach": 3657729
+    "reach": 3680827
   },
   {
     "environment": "Train carriage interior",
-    "cover_pct": 6.46,
-    "reach": 3591325
+    "cover_pct": 6.36,
+    "reach": 3536381
+  },
+  {
+    "environment": "Shopping centre (exterior)",
+    "cover_pct": 6.34,
+    "reach": 3524976
   },
   {
     "environment": "Tube carriage interior",

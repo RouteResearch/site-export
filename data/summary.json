@@ -1,69 +1,69 @@
 {
   "frames": {
-    "total": 374552,
-    "classic": 354338,
-    "digital": 20214
+    "total": 374333,
+    "classic": 353527,
+    "digital": 20806
   },
-  "weekly_impacts": 13871030298,
+  "weekly_impacts": 14071763228,
   "reach": {
-    "total": 53883591,
-    "cover_pct": 96.93,
-    "digital_only": 48452348,
-    "classic_only": 53588859,
-    "digital_cover_pct": 87.16,
-    "classic_cover_pct": 96.4
+    "total": 53891802,
+    "cover_pct": 96.94,
+    "digital_only": 48789816,
+    "classic_only": 53597829,
+    "digital_cover_pct": 87.77,
+    "classic_cover_pct": 96.41
   },
   "population": 55590969,
   "reach_by_month": [
     {
       "month": "Jan",
-      "reach": 53840475
+      "reach": 53848824
     },
     {
       "month": "Feb",
-      "reach": 53856036
+      "reach": 53864025
     },
     {
       "month": "Mar",
-      "reach": 53883590
+      "reach": 53891802
     },
     {
       "month": "Apr",
-      "reach": 53866394
+      "reach": 53873814
     },
     {
       "month": "May",
-      "reach": 53883855
+      "reach": 53890926
     },
     {
       "month": "Jun",
-      "reach": 53887518
+      "reach": 53894868
     },
     {
       "month": "Jul",
-      "reach": 53886480
+      "reach": 53893837
     },
     {
       "month": "Aug",
-      "reach": 53854989
+      "reach": 53862335
     },
     {
       "month": "Sep",
-      "reach": 53883147
+      "reach": 53889743
     },
     {
       "month": "Oct",
-      "reach": 53886569
+      "reach": 53893198
     },
     {
       "month": "Nov",
-      "reach": 53902432
+      "reach": 53909809
     },
     {
       "month": "Dec",
-      "reach": 53806884
+      "reach": 53815850
     }
   ],
-  "release": "Route 59",
+  "release": "Route 60",
   "data_week": "March 2026"
 }

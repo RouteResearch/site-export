@@ -2,49 +2,49 @@
   {
     "region": "London",
     "environment": "UndergroundStation-London",
-    "total_weekly_impacts": 3237838552,
-    "classic_impacts": 2417141543,
-    "digital_impacts": 820697009,
+    "total_weekly_impacts": 3238703007,
+    "classic_impacts": 2416757009,
+    "digital_impacts": 821945998,
     "digital_pct": 25
   },
   {
     "region": "London",
     "environment": "Roadside (Inventory with a vehicular audience)",
-    "total_weekly_impacts": 2553581219,
-    "classic_impacts": 1564835191,
-    "digital_impacts": 988746028,
+    "total_weekly_impacts": 2584563829,
+    "classic_impacts": 1569412153,
+    "digital_impacts": 1015151676,
     "digital_pct": 39
   },
   {
     "region": "London",
     "environment": "Rail Station",
-    "total_weekly_impacts": 926572827,
-    "classic_impacts": 362269121,
-    "digital_impacts": 564303706,
+    "total_weekly_impacts": 936432562,
+    "classic_impacts": 369231019,
+    "digital_impacts": 567201543,
     "digital_pct": 61
   },
   {
     "region": "London",
     "environment": "Shopping centres (interior)",
-    "total_weekly_impacts": 768554359,
-    "classic_impacts": 18213152,
-    "digital_impacts": 750341207,
+    "total_weekly_impacts": 782554401,
+    "classic_impacts": 19250910,
+    "digital_impacts": 763303491,
     "digital_pct": 98
   },
   {
     "region": "Midlands",
     "environment": "Roadside (Inventory with a vehicular audience)",
-    "total_weekly_impacts": 711580211,
-    "classic_impacts": 402820018,
-    "digital_impacts": 308760193,
-    "digital_pct": 43
+    "total_weekly_impacts": 712647638,
+    "classic_impacts": 398720660,
+    "digital_impacts": 313926978,
+    "digital_pct": 44
   },
   {
     "region": "North West",
     "environment": "Roadside (Inventory with a vehicular audience)",
-    "total_weekly_impacts": 672062421,
-    "classic_impacts": 391717286,
-    "digital_impacts": 280345135,
+    "total_weekly_impacts": 676301037,
+    "classic_impacts": 390358456,
+    "digital_impacts": 285942581,
     "digital_pct": 42
   },
   {
@@ -58,42 +58,42 @@
   {
     "region": "Yorkshire",
     "environment": "Roadside (Inventory with a vehicular audience)",
-    "total_weekly_impacts": 419799276,
-    "classic_impacts": 269123607,
-    "digital_impacts": 150675669,
+    "total_weekly_impacts": 422609858,
+    "classic_impacts": 271463442,
+    "digital_impacts": 151146416,
     "digital_pct": 36
+  },
+  {
+    "region": "North West",
+    "environment": "Shopping centres (interior)",
+    "total_weekly_impacts": 336202646,
+    "classic_impacts": 58615198,
+    "digital_impacts": 277587448,
+    "digital_pct": 83
   },
   {
     "region": "Central Scotland",
     "environment": "Roadside (Inventory with a vehicular audience)",
-    "total_weekly_impacts": 320823075,
-    "classic_impacts": 200081594,
-    "digital_impacts": 120741481,
+    "total_weekly_impacts": 319122831,
+    "classic_impacts": 196628116,
+    "digital_impacts": 122494715,
     "digital_pct": 38
   },
   {
     "region": "South and South-East",
     "environment": "Roadside (Inventory with a vehicular audience)",
-    "total_weekly_impacts": 287496956,
-    "classic_impacts": 207083170,
-    "digital_impacts": 80413786,
-    "digital_pct": 28
+    "total_weekly_impacts": 289304948,
+    "classic_impacts": 203660191,
+    "digital_impacts": 85644757,
+    "digital_pct": 30
   },
   {
     "region": "Midlands",
     "environment": "Shopping centres (interior)",
-    "total_weekly_impacts": 282719911,
+    "total_weekly_impacts": 285592570,
     "classic_impacts": 21908153,
-    "digital_impacts": 260811758,
+    "digital_impacts": 263684417,
     "digital_pct": 92
-  },
-  {
-    "region": "North West",
-    "environment": "Shopping centres (interior)",
-    "total_weekly_impacts": 231078027,
-    "classic_impacts": 58615198,
-    "digital_impacts": 172462829,
-    "digital_pct": 75
   },
   {
     "region": "London",
@@ -106,34 +106,34 @@
   {
     "region": "Yorkshire",
     "environment": "Shopping centres (interior)",
-    "total_weekly_impacts": 176192770,
-    "classic_impacts": 415153,
-    "digital_impacts": 175777617,
+    "total_weekly_impacts": 174614621,
+    "classic_impacts": 160456,
+    "digital_impacts": 174454165,
     "digital_pct": 100
   },
   {
     "region": "Wales",
     "environment": "Roadside (Inventory with a vehicular audience)",
-    "total_weekly_impacts": 166624370,
-    "classic_impacts": 133986388,
-    "digital_impacts": 32637982,
+    "total_weekly_impacts": 167736255,
+    "classic_impacts": 134108761,
+    "digital_impacts": 33627494,
     "digital_pct": 20
-  },
-  {
-    "region": "Central Scotland",
-    "environment": "Shopping centres (interior)",
-    "total_weekly_impacts": 149226556,
-    "classic_impacts": 4310993,
-    "digital_impacts": 144915563,
-    "digital_pct": 97
   },
   {
     "region": "North East",
     "environment": "Roadside (Inventory with a vehicular audience)",
-    "total_weekly_impacts": 145805164,
-    "classic_impacts": 92128554,
-    "digital_impacts": 53676610,
-    "digital_pct": 37
+    "total_weekly_impacts": 161152350,
+    "classic_impacts": 105148677,
+    "digital_impacts": 56003673,
+    "digital_pct": 35
+  },
+  {
+    "region": "Central Scotland",
+    "environment": "Shopping centres (interior)",
+    "total_weekly_impacts": 152736919,
+    "classic_impacts": 4310993,
+    "digital_impacts": 148425926,
+    "digital_pct": 97
   },
   {
     "region": "North West",
@@ -154,18 +154,18 @@
   {
     "region": "East Of England",
     "environment": "Roadside (Inventory with a vehicular audience)",
-    "total_weekly_impacts": 118609153,
-    "classic_impacts": 85308294,
-    "digital_impacts": 33300859,
-    "digital_pct": 28
+    "total_weekly_impacts": 119204732,
+    "classic_impacts": 84727162,
+    "digital_impacts": 34477570,
+    "digital_pct": 29
   },
   {
     "region": "North East",
     "environment": "Shopping centres (interior)",
-    "total_weekly_impacts": 114117817,
+    "total_weekly_impacts": 118174890,
     "classic_impacts": 9919329,
-    "digital_impacts": 104198488,
-    "digital_pct": 91
+    "digital_impacts": 108255561,
+    "digital_pct": 92
   },
   {
     "region": "Midlands",
@@ -178,8 +178,8 @@
   {
     "region": "North West",
     "environment": "Rail Station",
-    "total_weekly_impacts": 90621090,
-    "classic_impacts": 63182028,
+    "total_weekly_impacts": 90504994,
+    "classic_impacts": 63065932,
     "digital_impacts": 27439062,
     "digital_pct": 30
   },
@@ -194,10 +194,10 @@
   {
     "region": "South and South-East",
     "environment": "Shopping centres (interior)",
-    "total_weekly_impacts": 74646847,
+    "total_weekly_impacts": 75873319,
     "classic_impacts": 5647558,
-    "digital_impacts": 68999289,
-    "digital_pct": 92
+    "digital_impacts": 70225761,
+    "digital_pct": 93
   },
   {
     "region": "Central Scotland",
@@ -210,42 +210,42 @@
   {
     "region": "West",
     "environment": "Roadside (Inventory with a vehicular audience)",
-    "total_weekly_impacts": 72004874,
-    "classic_impacts": 39201622,
-    "digital_impacts": 32803252,
-    "digital_pct": 46
+    "total_weekly_impacts": 71902652,
+    "classic_impacts": 38430766,
+    "digital_impacts": 33471886,
+    "digital_pct": 47
   },
   {
     "region": "South and South-East",
     "environment": "Rail Station",
-    "total_weekly_impacts": 71515873,
-    "classic_impacts": 47532446,
-    "digital_impacts": 23983427,
+    "total_weekly_impacts": 71370899,
+    "classic_impacts": 47374574,
+    "digital_impacts": 23996325,
     "digital_pct": 34
   },
   {
     "region": "Midlands",
     "environment": "Rail Station",
-    "total_weekly_impacts": 55929557,
+    "total_weekly_impacts": 55931183,
     "classic_impacts": 26942087,
-    "digital_impacts": 28987470,
+    "digital_impacts": 28989096,
     "digital_pct": 52
   },
   {
     "region": "South West",
     "environment": "Roadside (Inventory with a vehicular audience)",
-    "total_weekly_impacts": 50607920,
-    "classic_impacts": 37509367,
-    "digital_impacts": 13098553,
+    "total_weekly_impacts": 50843152,
+    "classic_impacts": 37487946,
+    "digital_impacts": 13355206,
     "digital_pct": 26
   },
   {
     "region": "Central Scotland",
     "environment": "Rail Station",
-    "total_weekly_impacts": 48015521,
-    "classic_impacts": 18083981,
+    "total_weekly_impacts": 47217833,
+    "classic_impacts": 17286293,
     "digital_impacts": 29931540,
-    "digital_pct": 62
+    "digital_pct": 63
   },
   {
     "region": "South and South-East",
@@ -258,17 +258,17 @@
   {
     "region": "Yorkshire",
     "environment": "Rail Station",
-    "total_weekly_impacts": 44619045,
-    "classic_impacts": 36120605,
+    "total_weekly_impacts": 44261924,
+    "classic_impacts": 35763484,
     "digital_impacts": 8498440,
     "digital_pct": 19
   },
   {
     "region": "North Scotland",
     "environment": "Roadside (Inventory with a vehicular audience)",
-    "total_weekly_impacts": 40649972,
-    "classic_impacts": 23611588,
-    "digital_impacts": 17038384,
+    "total_weekly_impacts": 40868548,
+    "classic_impacts": 23671520,
+    "digital_impacts": 17197028,
     "digital_pct": 42
   },
   {
@@ -282,10 +282,10 @@
   {
     "region": "London",
     "environment": "Supermarket (exterior)",
-    "total_weekly_impacts": 34787925,
+    "total_weekly_impacts": 35348226,
     "classic_impacts": 7902196,
-    "digital_impacts": 26885729,
-    "digital_pct": 77
+    "digital_impacts": 27446030,
+    "digital_pct": 78
   },
   {
     "region": "East Of England",
@@ -294,6 +294,14 @@
     "classic_impacts": 34315563,
     "digital_impacts": 0,
     "digital_pct": 0
+  },
+  {
+    "region": "West",
+    "environment": "Shopping centres (interior)",
+    "total_weekly_impacts": 30610506,
+    "classic_impacts": 1828266,
+    "digital_impacts": 28782240,
+    "digital_pct": 94
   },
   {
     "region": "North East",
@@ -306,41 +314,33 @@
   {
     "region": "Midlands",
     "environment": "Supermarket (exterior)",
-    "total_weekly_impacts": 28911364,
+    "total_weekly_impacts": 29054733,
     "classic_impacts": 8501521,
-    "digital_impacts": 20409843,
+    "digital_impacts": 20553212,
     "digital_pct": 71
   },
   {
     "region": "South and South-East",
     "environment": "Supermarket (exterior)",
-    "total_weekly_impacts": 27215229,
+    "total_weekly_impacts": 27228151,
     "classic_impacts": 7492360,
-    "digital_impacts": 19722869,
+    "digital_impacts": 19735791,
     "digital_pct": 72
-  },
-  {
-    "region": "West",
-    "environment": "Shopping centres (interior)",
-    "total_weekly_impacts": 26737578,
-    "classic_impacts": 1828266,
-    "digital_impacts": 24909312,
-    "digital_pct": 93
   },
   {
     "region": "East Of England",
     "environment": "Shopping centres (interior)",
-    "total_weekly_impacts": 25266927,
+    "total_weekly_impacts": 24581571,
     "classic_impacts": 2615036,
-    "digital_impacts": 22651891,
-    "digital_pct": 90
+    "digital_impacts": 21966535,
+    "digital_pct": 89
   },
   {
     "region": "North West",
     "environment": "Supermarket (exterior)",
-    "total_weekly_impacts": 24505674,
+    "total_weekly_impacts": 24542580,
     "classic_impacts": 4469552,
-    "digital_impacts": 20036122,
+    "digital_impacts": 20073028,
     "digital_pct": 82
   },
   {
@@ -352,6 +352,14 @@
     "digital_pct": 0
   },
   {
+    "region": "East Of England",
+    "environment": "Rail Station",
+    "total_weekly_impacts": 23919739,
+    "classic_impacts": 10304337,
+    "digital_impacts": 13615402,
+    "digital_pct": 57
+  },
+  {
     "region": "Yorkshire",
     "environment": "Supermarket (exterior)",
     "total_weekly_impacts": 23742596,
@@ -360,27 +368,19 @@
     "digital_pct": 69
   },
   {
-    "region": "East Of England",
-    "environment": "Rail Station",
-    "total_weekly_impacts": 23645174,
-    "classic_impacts": 10696076,
-    "digital_impacts": 12949098,
-    "digital_pct": 55
-  },
-  {
     "region": "North East",
     "environment": "Rail Station",
-    "total_weekly_impacts": 22684098,
+    "total_weekly_impacts": 22696679,
     "classic_impacts": 15433414,
-    "digital_impacts": 7250684,
+    "digital_impacts": 7263265,
     "digital_pct": 32
   },
   {
     "region": "East Of England",
     "environment": "Supermarket (exterior)",
-    "total_weekly_impacts": 22475960,
+    "total_weekly_impacts": 22615457,
     "classic_impacts": 4791272,
-    "digital_impacts": 17684688,
+    "digital_impacts": 17824185,
     "digital_pct": 79
   },
   {
@@ -418,8 +418,8 @@
   {
     "region": "London",
     "environment": "Train carriage interior",
-    "total_weekly_impacts": 17117098,
-    "classic_impacts": 17117098,
+    "total_weekly_impacts": 16687437,
+    "classic_impacts": 16687437,
     "digital_impacts": 0,
     "digital_pct": 0
   },
@@ -432,14 +432,6 @@
     "digital_pct": 98
   },
   {
-    "region": "South West",
-    "environment": "Shopping centres (interior)",
-    "total_weekly_impacts": 15545925,
-    "classic_impacts": 2124980,
-    "digital_impacts": 13420945,
-    "digital_pct": 86
-  },
-  {
     "region": "North Scotland",
     "environment": "Bus (Bus exterior)",
     "total_weekly_impacts": 14789557,
@@ -450,8 +442,8 @@
   {
     "region": "South and South-East",
     "environment": "Train carriage interior",
-    "total_weekly_impacts": 14157521,
-    "classic_impacts": 14157521,
+    "total_weekly_impacts": 14447926,
+    "classic_impacts": 14447926,
     "digital_impacts": 0,
     "digital_pct": 0
   },
@@ -464,6 +456,22 @@
     "digital_pct": 86
   },
   {
+    "region": "Wales",
+    "environment": "Supermarket (exterior)",
+    "total_weekly_impacts": 13564246,
+    "classic_impacts": 928080,
+    "digital_impacts": 12636166,
+    "digital_pct": 93
+  },
+  {
+    "region": "North Scotland",
+    "environment": "Shopping centres (interior)",
+    "total_weekly_impacts": 12941614,
+    "classic_impacts": 3085120,
+    "digital_impacts": 9856494,
+    "digital_pct": 76
+  },
+  {
     "region": "Central Scotland",
     "environment": "Taxi (Taxi exteriors)",
     "total_weekly_impacts": 12611453,
@@ -474,9 +482,9 @@
   {
     "region": "Central Scotland",
     "environment": "Supermarket (exterior)",
-    "total_weekly_impacts": 11847202,
+    "total_weekly_impacts": 11961751,
     "classic_impacts": 2014515,
-    "digital_impacts": 9832687,
+    "digital_impacts": 9947236,
     "digital_pct": 83
   },
   {
@@ -486,14 +494,6 @@
     "classic_impacts": 4800167,
     "digital_impacts": 6933681,
     "digital_pct": 59
-  },
-  {
-    "region": "Wales",
-    "environment": "Supermarket (exterior)",
-    "total_weekly_impacts": 11623651,
-    "classic_impacts": 928080,
-    "digital_impacts": 10695571,
-    "digital_pct": 92
   },
   {
     "region": "South West",
@@ -512,28 +512,44 @@
     "digital_pct": 63
   },
   {
-    "region": "Midlands",
-    "environment": "Shopping centre (exterior)",
-    "total_weekly_impacts": 9701694,
-    "classic_impacts": 2755098,
-    "digital_impacts": 6946596,
-    "digital_pct": 72
+    "region": "South West",
+    "environment": "Shopping centres (interior)",
+    "total_weekly_impacts": 10234870,
+    "classic_impacts": 2124980,
+    "digital_impacts": 8109890,
+    "digital_pct": 79
   },
   {
     "region": "West",
     "environment": "Rail Station",
-    "total_weekly_impacts": 9270569,
-    "classic_impacts": 5375612,
+    "total_weekly_impacts": 9251826,
+    "classic_impacts": 5356869,
     "digital_impacts": 3894957,
     "digital_pct": 42
   },
   {
+    "region": "Midlands",
+    "environment": "Shopping centre (exterior)",
+    "total_weekly_impacts": 9143935,
+    "classic_impacts": 2197339,
+    "digital_impacts": 6946596,
+    "digital_pct": 76
+  },
+  {
     "region": "West",
     "environment": "Supermarket (exterior)",
-    "total_weekly_impacts": 9196126,
+    "total_weekly_impacts": 9098705,
     "classic_impacts": 1228768,
-    "digital_impacts": 7967358,
-    "digital_pct": 87
+    "digital_impacts": 7869937,
+    "digital_pct": 86
+  },
+  {
+    "region": "North East",
+    "environment": "Supermarket (exterior)",
+    "total_weekly_impacts": 8694164,
+    "classic_impacts": 2467890,
+    "digital_impacts": 6226274,
+    "digital_pct": 72
   },
   {
     "region": "North West",
@@ -562,26 +578,10 @@
   {
     "region": "North West",
     "environment": "Shopping centre (exterior)",
-    "total_weekly_impacts": 8370120,
+    "total_weekly_impacts": 8369754,
     "classic_impacts": 62586,
-    "digital_impacts": 8307534,
+    "digital_impacts": 8307168,
     "digital_pct": 99
-  },
-  {
-    "region": "North Scotland",
-    "environment": "Shopping centres (interior)",
-    "total_weekly_impacts": 8141036,
-    "classic_impacts": 3085120,
-    "digital_impacts": 5055916,
-    "digital_pct": 62
-  },
-  {
-    "region": "North East",
-    "environment": "Supermarket (exterior)",
-    "total_weekly_impacts": 7861272,
-    "classic_impacts": 2467890,
-    "digital_impacts": 5393382,
-    "digital_pct": 69
   },
   {
     "region": "West",
@@ -610,10 +610,10 @@
   {
     "region": "Border",
     "environment": "Roadside (Inventory with a vehicular audience)",
-    "total_weekly_impacts": 5321661,
+    "total_weekly_impacts": 5449433,
     "classic_impacts": 3482926,
-    "digital_impacts": 1838735,
-    "digital_pct": 35
+    "digital_impacts": 1966507,
+    "digital_pct": 36
   },
   {
     "region": "South and South-East",
@@ -624,20 +624,20 @@
     "digital_pct": 83
   },
   {
+    "region": "North Scotland",
+    "environment": "Supermarket (exterior)",
+    "total_weekly_impacts": 4860487,
+    "classic_impacts": 0,
+    "digital_impacts": 4860487,
+    "digital_pct": 100
+  },
+  {
     "region": "South West",
     "environment": "Supermarket (exterior)",
     "total_weekly_impacts": 4665023,
     "classic_impacts": 38777,
     "digital_impacts": 4626246,
     "digital_pct": 99
-  },
-  {
-    "region": "North Scotland",
-    "environment": "Supermarket (exterior)",
-    "total_weekly_impacts": 4627009,
-    "classic_impacts": 0,
-    "digital_impacts": 4627009,
-    "digital_pct": 100
   },
   {
     "region": "Border",
@@ -650,10 +650,10 @@
   {
     "region": "South West",
     "environment": "Rail Station",
-    "total_weekly_impacts": 3199818,
+    "total_weekly_impacts": 3386161,
     "classic_impacts": 2406922,
-    "digital_impacts": 792896,
-    "digital_pct": 25
+    "digital_impacts": 979239,
+    "digital_pct": 29
   },
   {
     "region": "Yorkshire",
@@ -696,28 +696,20 @@
     "digital_pct": 67
   },
   {
-    "region": "North West",
-    "environment": "Train carriage interior",
-    "total_weekly_impacts": 1745667,
-    "classic_impacts": 1745667,
-    "digital_impacts": 0,
-    "digital_pct": 0
-  },
-  {
-    "region": "North Scotland",
-    "environment": "Rail Station",
-    "total_weekly_impacts": 1391076,
-    "classic_impacts": 1217272,
-    "digital_impacts": 173804,
-    "digital_pct": 12
-  },
-  {
     "region": "Central Scotland",
     "environment": "Motorway service stations",
     "total_weekly_impacts": 1377607,
     "classic_impacts": 437580,
     "digital_impacts": 940027,
     "digital_pct": 68
+  },
+  {
+    "region": "North Scotland",
+    "environment": "Rail Station",
+    "total_weekly_impacts": 1271340,
+    "classic_impacts": 1097536,
+    "digital_impacts": 173804,
+    "digital_pct": 14
   },
   {
     "region": "North East",
@@ -728,20 +720,28 @@
     "digital_pct": 55
   },
   {
-    "region": "East Of England",
-    "environment": "Shopping centre (exterior)",
-    "total_weekly_impacts": 1156214,
-    "classic_impacts": 1037012,
-    "digital_impacts": 119202,
-    "digital_pct": 10
-  },
-  {
     "region": "South West",
     "environment": "Motorway service stations",
     "total_weekly_impacts": 1116858,
     "classic_impacts": 533616,
     "digital_impacts": 583242,
     "digital_pct": 52
+  },
+  {
+    "region": "North West",
+    "environment": "Train carriage interior",
+    "total_weekly_impacts": 1077105,
+    "classic_impacts": 1077105,
+    "digital_impacts": 0,
+    "digital_pct": 0
+  },
+  {
+    "region": "East Of England",
+    "environment": "Shopping centre (exterior)",
+    "total_weekly_impacts": 955565,
+    "classic_impacts": 836363,
+    "digital_impacts": 119202,
+    "digital_pct": 12
   },
   {
     "region": "South West",
@@ -784,20 +784,20 @@
     "digital_pct": 100
   },
   {
-    "region": "South West",
-    "environment": "Train carriage interior",
-    "total_weekly_impacts": 318175,
-    "classic_impacts": 318175,
-    "digital_impacts": 0,
-    "digital_pct": 0
-  },
-  {
     "region": "Border",
     "environment": "Supermarket (exterior)",
-    "total_weekly_impacts": 291828,
+    "total_weekly_impacts": 361459,
     "classic_impacts": 0,
-    "digital_impacts": 291828,
+    "digital_impacts": 361459,
     "digital_pct": 100
+  },
+  {
+    "region": "South West",
+    "environment": "Train carriage interior",
+    "total_weekly_impacts": 354861,
+    "classic_impacts": 354861,
+    "digital_impacts": 0,
+    "digital_pct": 0
   },
   {
     "region": "Wales",

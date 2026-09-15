@@ -1,30 +1,30 @@
 [
   {
     "environment": "Roadside (Inventory with a vehicular audience)",
-    "total_weekly_impacts": 5564966258,
-    "classic_impacts": 3450889598,
-    "digital_impacts": 2114076660,
-    "digital_pct": 38
+    "total_weekly_impacts": 5621707252,
+    "classic_impacts": 3457300771,
+    "digital_impacts": 2164406481,
+    "digital_pct": 39
   },
   {
     "environment": "UndergroundStation-London",
-    "total_weekly_impacts": 3237838552,
-    "classic_impacts": 2417141543,
-    "digital_impacts": 820697009,
+    "total_weekly_impacts": 3238703007,
+    "classic_impacts": 2416757009,
+    "digital_impacts": 821945998,
     "digital_pct": 25
   },
   {
     "environment": "Shopping centres (interior)",
-    "total_weekly_impacts": 1912248547,
-    "classic_impacts": 128682933,
-    "digital_impacts": 1783565614,
-    "digital_pct": 93
+    "total_weekly_impacts": 2044138721,
+    "classic_impacts": 129465994,
+    "digital_impacts": 1914672727,
+    "digital_pct": 94
   },
   {
     "environment": "Rail Station",
-    "total_weekly_impacts": 1305946489,
-    "classic_impacts": 596494445,
-    "digital_impacts": 709452044,
+    "total_weekly_impacts": 1314726985,
+    "classic_impacts": 601497350,
+    "digital_impacts": 713229635,
     "digital_pct": 54
   },
   {
@@ -36,9 +36,9 @@
   },
   {
     "environment": "Supermarket (exterior)",
-    "total_weekly_impacts": 211750849,
+    "total_weekly_impacts": 215737565,
     "classic_impacts": 47265229,
-    "digital_impacts": 164485620,
+    "digital_impacts": 168472336,
     "digital_pct": 78
   },
   {
@@ -64,15 +64,15 @@
   },
   {
     "environment": "Shopping centre (exterior)",
-    "total_weekly_impacts": 44267643,
-    "classic_impacts": 5130373,
-    "digital_impacts": 39137270,
-    "digital_pct": 88
+    "total_weekly_impacts": 43508869,
+    "classic_impacts": 4371965,
+    "digital_impacts": 39136904,
+    "digital_pct": 90
   },
   {
     "environment": "Train carriage interior",
-    "total_weekly_impacts": 37759626,
-    "classic_impacts": 37759626,
+    "total_weekly_impacts": 36988496,
+    "classic_impacts": 36988496,
     "digital_impacts": 0,
     "digital_pct": 0
   },

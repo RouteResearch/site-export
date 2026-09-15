@@ -1,202 +1,202 @@
 [
   {
     "conurbation": "Greater London",
-    "weekly_impacts": 8133323303,
-    "classic_impacts": 5108892326,
-    "digital_impacts": 3024430977,
+    "weekly_impacts": 8189778358,
+    "classic_impacts": 5121552204,
+    "digital_impacts": 3068226154,
     "classic_pct": 63,
     "digital_pct": 37
   },
   {
     "conurbation": "No conurbation",
-    "weekly_impacts": 1625955485,
-    "classic_impacts": 961316439,
-    "digital_impacts": 664639046,
+    "weekly_impacts": 1630196302,
+    "classic_impacts": 954909120,
+    "digital_impacts": 675287182,
     "classic_pct": 59,
     "digital_pct": 41
   },
   {
-    "conurbation": "West Midlands",
-    "weekly_impacts": 811080595,
-    "classic_impacts": 370427889,
-    "digital_impacts": 440652706,
-    "classic_pct": 46,
-    "digital_pct": 54
-  },
-  {
     "conurbation": "Greater Manchester",
-    "weekly_impacts": 718905321,
-    "classic_impacts": 392201810,
-    "digital_impacts": 326703511,
-    "classic_pct": 55,
-    "digital_pct": 45
-  },
-  {
-    "conurbation": "Greater Glasgow",
-    "weekly_impacts": 373530025,
-    "classic_impacts": 176913479,
-    "digital_impacts": 196616546,
+    "weekly_impacts": 829645113,
+    "classic_impacts": 392845388,
+    "digital_impacts": 436799725,
     "classic_pct": 47,
     "digital_pct": 53
   },
   {
+    "conurbation": "West Midlands",
+    "weekly_impacts": 811614150,
+    "classic_impacts": 367012091,
+    "digital_impacts": 444602059,
+    "classic_pct": 45,
+    "digital_pct": 55
+  },
+  {
+    "conurbation": "Greater Glasgow",
+    "weekly_impacts": 374247205,
+    "classic_impacts": 173363276,
+    "digital_impacts": 200883929,
+    "classic_pct": 46,
+    "digital_pct": 54
+  },
+  {
     "conurbation": "West Yorkshire",
-    "weekly_impacts": 356929606,
-    "classic_impacts": 210510982,
-    "digital_impacts": 146418624,
+    "weekly_impacts": 361641311,
+    "classic_impacts": 211716678,
+    "digital_impacts": 149924633,
     "classic_pct": 59,
     "digital_pct": 41
   },
   {
     "conurbation": "Liverpool",
-    "weekly_impacts": 259281677,
-    "classic_impacts": 138226770,
-    "digital_impacts": 121054907,
+    "weekly_impacts": 257735346,
+    "classic_impacts": 137567372,
+    "digital_impacts": 120167974,
     "classic_pct": 53,
     "digital_pct": 47
   },
   {
     "conurbation": "Tyneside",
-    "weekly_impacts": 226894034,
-    "classic_impacts": 86678526,
-    "digital_impacts": 140215508,
-    "classic_pct": 38,
-    "digital_pct": 62
+    "weekly_impacts": 242382382,
+    "classic_impacts": 101010225,
+    "digital_impacts": 141372157,
+    "classic_pct": 42,
+    "digital_pct": 58
   },
   {
     "conurbation": "Sheffield",
-    "weekly_impacts": 224236800,
-    "classic_impacts": 75699200,
-    "digital_impacts": 148537600,
-    "classic_pct": 34,
-    "digital_pct": 66
+    "weekly_impacts": 230088830,
+    "classic_impacts": 75623565,
+    "digital_impacts": 154465265,
+    "classic_pct": 33,
+    "digital_pct": 67
   },
   {
     "conurbation": "Cardiff",
-    "weekly_impacts": 168258968,
-    "classic_impacts": 109037707,
-    "digital_impacts": 59221261,
+    "weekly_impacts": 168722680,
+    "classic_impacts": 108996400,
+    "digital_impacts": 59726280,
     "classic_pct": 65,
     "digital_pct": 35
   },
   {
     "conurbation": "Edinburgh",
-    "weekly_impacts": 151752381,
-    "classic_impacts": 84601871,
-    "digital_impacts": 67150510,
-    "classic_pct": 56,
-    "digital_pct": 44
+    "weekly_impacts": 151949449,
+    "classic_impacts": 84227394,
+    "digital_impacts": 67722055,
+    "classic_pct": 55,
+    "digital_pct": 45
   },
   {
     "conurbation": "South Hampshire",
-    "weekly_impacts": 124549870,
-    "classic_impacts": 72016666,
-    "digital_impacts": 52533204,
+    "weekly_impacts": 122736307,
+    "classic_impacts": 70801489,
+    "digital_impacts": 51934818,
     "classic_pct": 58,
     "digital_pct": 42
   },
   {
     "conurbation": "Bristol",
-    "weekly_impacts": 109763404,
-    "classic_impacts": 48968944,
-    "digital_impacts": 60794460,
-    "classic_pct": 45,
-    "digital_pct": 55
+    "weekly_impacts": 113318344,
+    "classic_impacts": 48196062,
+    "digital_impacts": 65122282,
+    "classic_pct": 43,
+    "digital_pct": 57
   },
   {
     "conurbation": "Nottingham",
-    "weekly_impacts": 96410391,
-    "classic_impacts": 36959054,
-    "digital_impacts": 59451337,
-    "classic_pct": 38,
-    "digital_pct": 62
+    "weekly_impacts": 99124187,
+    "classic_impacts": 36465605,
+    "digital_impacts": 62658582,
+    "classic_pct": 37,
+    "digital_pct": 63
   },
   {
     "conurbation": "Brighton and Hove",
-    "weekly_impacts": 68097597,
-    "classic_impacts": 42816066,
-    "digital_impacts": 25281531,
-    "classic_pct": 63,
-    "digital_pct": 37
+    "weekly_impacts": 67655049,
+    "classic_impacts": 41985651,
+    "digital_impacts": 25669398,
+    "classic_pct": 62,
+    "digital_pct": 38
   },
   {
     "conurbation": "Coventry",
-    "weekly_impacts": 66275131,
-    "classic_impacts": 50035256,
-    "digital_impacts": 16239875,
+    "weekly_impacts": 65760292,
+    "classic_impacts": 49479871,
+    "digital_impacts": 16280421,
     "classic_pct": 75,
     "digital_pct": 25
   },
   {
     "conurbation": "Reading",
-    "weekly_impacts": 60255151,
-    "classic_impacts": 29009442,
-    "digital_impacts": 31245709,
-    "classic_pct": 48,
-    "digital_pct": 52
+    "weekly_impacts": 61848123,
+    "classic_impacts": 28938605,
+    "digital_impacts": 32909518,
+    "classic_pct": 47,
+    "digital_pct": 53
   },
   {
     "conurbation": "Leicester",
-    "weekly_impacts": 55614133,
-    "classic_impacts": 31420798,
-    "digital_impacts": 24193335,
-    "classic_pct": 56,
-    "digital_pct": 44
+    "weekly_impacts": 55620307,
+    "classic_impacts": 31587426,
+    "digital_impacts": 24032881,
+    "classic_pct": 57,
+    "digital_pct": 43
   },
   {
     "conurbation": "Kingston upon Hull",
-    "weekly_impacts": 49439955,
-    "classic_impacts": 22127580,
-    "digital_impacts": 27312375,
-    "classic_pct": 45,
-    "digital_pct": 55
+    "weekly_impacts": 46152093,
+    "classic_impacts": 22974849,
+    "digital_impacts": 23177244,
+    "classic_pct": 50,
+    "digital_pct": 50
   },
   {
     "conurbation": "Stoke-on-Trent",
-    "weekly_impacts": 43441247,
-    "classic_impacts": 27128276,
-    "digital_impacts": 16312971,
+    "weekly_impacts": 43675811,
+    "classic_impacts": 27170187,
+    "digital_impacts": 16505624,
     "classic_pct": 62,
     "digital_pct": 38
   },
   {
     "conurbation": "Teesside",
-    "weekly_impacts": 36722812,
-    "classic_impacts": 27020472,
-    "digital_impacts": 9702340,
-    "classic_pct": 74,
-    "digital_pct": 26
+    "weekly_impacts": 36030543,
+    "classic_impacts": 25893008,
+    "digital_impacts": 10137535,
+    "classic_pct": 72,
+    "digital_pct": 28
   },
   {
     "conurbation": "Bournemouth/Poole",
-    "weekly_impacts": 34102690,
-    "classic_impacts": 22466255,
-    "digital_impacts": 11636435,
-    "classic_pct": 66,
-    "digital_pct": 34
+    "weekly_impacts": 34655480,
+    "classic_impacts": 22569597,
+    "digital_impacts": 12085883,
+    "classic_pct": 65,
+    "digital_pct": 35
   },
   {
     "conurbation": "Swansea",
-    "weekly_impacts": 27194579,
-    "classic_impacts": 18670181,
-    "digital_impacts": 8524398,
+    "weekly_impacts": 27302582,
+    "classic_impacts": 18745012,
+    "digital_impacts": 8557570,
     "classic_pct": 69,
     "digital_pct": 31
   },
   {
     "conurbation": "Birkenhead",
-    "weekly_impacts": 24855723,
-    "classic_impacts": 17428772,
-    "digital_impacts": 7426951,
-    "classic_pct": 70,
-    "digital_pct": 30
+    "weekly_impacts": 25126893,
+    "classic_impacts": 17262292,
+    "digital_impacts": 7864601,
+    "classic_pct": 69,
+    "digital_pct": 31
   },
   {
     "conurbation": "Southend On Sea",
-    "weekly_impacts": 24159444,
-    "classic_impacts": 17239605,
-    "digital_impacts": 6919839,
-    "classic_pct": 71,
-    "digital_pct": 29
+    "weekly_impacts": 24756115,
+    "classic_impacts": 17204065,
+    "digital_impacts": 7552050,
+    "classic_pct": 69,
+    "digital_pct": 31
   }
 ]

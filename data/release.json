@@ -1,9 +1,9 @@
 {
-  "release": "Route 59",
+  "release": "Route 60",
   "data_week": "March 2026",
   "schedule": "10s spot / 0s break",
   "population_base": "GB adults 15+",
   "source": "Route Research",
   "methodology_url": "https://www.route.org.uk/methodology.php",
-  "fetched_at": "2026-07-20T20:25:06+00:00"
+  "fetched_at": "2026-09-02T14:32:52+00:00"
 }

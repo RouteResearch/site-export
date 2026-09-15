@@ -1,11 +1,10 @@
 [
   {
-    "release": "Route 59",
-    "label": "Route Q2 2026 (R59)",
+    "release": "Route 60",
+    "label": "Route Q3 2026 (R60)",
     "notes": [
       "Frame inventory updates",
-      "Re-digitisation of Rail Station - Northumberland Park",
-      "The new Rail Carriage Interior maps have been submitted for South Western Railways and Great Northern lines"
+      "Update in Rail Carriage Interior - Merseyrail line"
     ]
   }
 ]

@@ -1,22 +1,22 @@
-# Route 59 - GB OOH Audience Data
+# Route 60 - GB OOH Audience Data
 Source: Route Research (https://www.route.org.uk)
-Release: Route 59
+Release: Route 60
 Data week: March 2026 (one representative week)
 Default schedule: 10-second spot / 0-second break
 Population base: GB adults aged 15+ (55,590,969)
-Generated: 2026-07-20
+Generated: 2026-09-14
 
 ## What this site contains
 Structured audience measurement data for Out-of-Home (OOH) advertising in Great Britain,
 published by Route Research. Route is the industry body that measures OOH audiences across
 all major formats and environments in GB.
 
-## Key headline figures (Route 59)
-- Total frames: 374,552 (354,338 classic posters + 20,214 digital screens)
-- Weekly reach: 53,883,591 adults 15+ (96.93% of GB population)
-- Weekly impacts: 13,871,030,298 (10s spot, 0s break, week in March 2026)
-- Digital-only reach: 48,452,348
-- Classic-only reach: 53,588,859
+## Key headline figures (Route 60)
+- Total frames: 374,333 (353,527 classic posters + 20,806 digital screens)
+- Weekly reach: 53,891,802 adults 15+ (96.94% of GB population)
+- Weekly impacts: 14,071,763,228 (10s spot, 0s break, week in March 2026)
+- Digital-only reach: 48,789,816
+- Classic-only reach: 53,597,829
 
 ## Data files (JSON)
 All data is available as structured JSON in the data/ directory.
@@ -33,25 +33,25 @@ trends.json                - frame counts + weekly impacts by release quarter, c
 
 ## Important caveats for agents
 1. SCHEDULE SENSITIVITY: Impact figures change significantly with spot/break schedule.
-   The headline 13,871,030,298 figure uses 10s:0s. A 10s:50s schedule reduces total impacts by ~35%.
+   The headline 14,071,763,228 figure uses 10s:0s. A 10s:50s schedule reduces total impacts by ~36%.
    Always confirm which schedule is being used before comparing figures.
 2. SEASONALITY: Reach is stable across the year. Impacts may vary.
-3. DIGITAL FRAMES: Only 5% of frames are digital (20,214 of 374,552) but digital reaches
-   48,452,348 adults due to concentration in high-traffic locations.
-4. LONDON DOMINANCE: Greater London accounts for 61% of all GB weekly impacts.
+3. DIGITAL FRAMES: Only 6% of frames are digital (20,806 of 374,333) but digital reaches
+   48,789,816 adults due to concentration in high-traffic locations.
+4. LONDON DOMINANCE: Greater London accounts for 60% of all GB weekly impacts.
 5. DATA WEEK: All data is from one week in March 2026. Route releases new data quarterly.
 
 ## Environments measured (13 total)
 Roadside (Inventory with a vehicular audience), UndergroundStation-London, Shopping centres (interior), Rail Station, Bus (Bus exterior), Supermarket (exterior), Tube carriage interior, Taxi (Taxi exteriors), Motorway service stations, Shopping centre (exterior), Train carriage interior, UndergroundStation-Glasgow, Tram or light railway carriage interior
 
 ## Regions (13 BARB TV regions)
-London, Midlands, North West, Yorkshire, Central Scotland, South and South-East, North East, Wales, East Of England, West, South West, North Scotland, Border
+London, North West, Midlands, Yorkshire, Central Scotland, South and South-East, North East, Wales, East Of England, West, South West, North Scotland, Border
 
 ## Demographic groups measured
 All Adults, Main Shopper, ABC1, C2DE, All Adults 55+, All Adults 35-54, All Adults 15-34, Main Shopper with children
 
 ## Media owners (top 6 by frame count)
-Global (229,059 frames), KBH (59,394 frames), JCDecaux (28,594 frames), Bauer Media Outdoor (28,200 frames), Bay Media (10,935 frames), Ubiquitous (6,105 frames)
+Global (228,414 frames), KBH (58,854 frames), JCDecaux (28,457 frames), Bauer Media Outdoor (28,000 frames), Bay Media (11,369 frames), Ubiquitous (6,105 frames)
 Full list of 39 owners in media-owners.json
 
 ## Methodology

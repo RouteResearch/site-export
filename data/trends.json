@@ -88,5 +88,14 @@
     "classic_impacts": 8007018144,
     "digital_impacts": 948869323,
     "total_impacts": 8955887468
+  },
+  {
+    "quarter": "Q3 2026",
+    "classic_frames": 353527,
+    "digital_frames": 20806,
+    "total_frames": 374333,
+    "classic_impacts": 8017309828,
+    "digital_impacts": 980610967,
+    "total_impacts": 8997920796
   }
 ]

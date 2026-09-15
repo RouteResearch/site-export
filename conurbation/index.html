@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Conurbation — Route 59</title>
+<title>Conurbation — Route 60</title>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Dataset","name":"Route 59 — OOH Impacts by Conurbation","description":"Weekly OOH impacts for named conurbations in Great Britain, split by classic vs digital frame type.","url":"/conurbation","creator":{"@type":"Organization","name":"Route Research"},"temporalCoverage":"2025-03","distribution":[{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"../data/impacts-by-conurbation.json"}]}
+{"@context":"https://schema.org","@type":"Dataset","name":"Route 60 — OOH Impacts by Conurbation","description":"Weekly OOH impacts for named conurbations in Great Britain, split by classic vs digital frame type.","url":"/conurbation","creator":{"@type":"Organization","name":"Route Research"},"temporalCoverage":"2026-03","distribution":[{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"../data/impacts-by-conurbation.json"}]}
 </script>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{--bg:#fff;--bg2:#f5f4f0;--text:#1a1a18;--text2:#5f5e5a;--text3:#888780;--border:rgba(0,0,0,0.1);--border2:rgba(0,0,0,0.18);--accent:#378ADD;--link:#333092;--logo-filter:invert(1);--r:8px}
+:root{--bg:#fff;--bg2:#f5f4f0;--text:#1a1a18;--text2:#5f5e5a;--text3:#888780;--border:rgba(0,0,0,0.1);--border2:rgba(0,0,0,0.18);--accent:#378ADD;--link:#333092;--logo-filter:none;--r:8px}
 @media(prefers-color-scheme:dark){:root{--link:#9A9CCD;--logo-filter:none;--bg:#1e1e1c;--bg2:#2a2a27;--text:#f0efeb;--text2:#b4b2a9;--text3:#888780;--border:rgba(255,255,255,0.08);--border2:rgba(255,255,255,0.16)}}
 body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.6}
 nav{background:var(--bg2);border-bottom:0.5px solid var(--border2);padding:0 2rem;display:flex;align-items:center;position:sticky;top:0;z-index:10;flex-wrap:wrap}
@@ -46,7 +46,7 @@ footer{border-top:0.5px solid var(--border);padding:1.5rem;font-size:12px;color:
 </head>
 <body>
 <nav>
-  <a class="nav-brand" href="../index.html"><img class="nav-logo" src="../assets/route-logo.png" alt="Route">Route 59</a>
+  <a class="nav-brand" href="../index.html"><img class="nav-logo" src="../assets/route_pink_logo.png" alt="Route">Route 60</a>
   <a class="nav-link" href="../index.html">Overview</a>
   <a class="nav-link" href="../environment/index.html">Environment</a>
   <a class="nav-link" href="../region/index.html">Region</a>
@@ -55,6 +55,7 @@ footer{border-top:0.5px solid var(--border);padding:1.5rem;font-size:12px;color:
   <a class="nav-link" href="../media-owner/index.html">Media Owner</a>
   <a class="nav-link" href="../frames/index.html">Frames</a>
   <a class="nav-link" href="../planning-summary/index.html">Key Stats</a>
+  <a class="nav-link" href="https://www.route.org.uk" style="margin-left:auto">route.org.uk ↗</a>
 </nav>
 <main>
   <h1>Conurbation analysis</h1>
@@ -84,69 +85,69 @@ footer{border-top:0.5px solid var(--border);padding:1.5rem;font-size:12px;color:
       <thead><tr><th>Conurbation</th><th>Classic %</th><th>Digital %</th><th>Weekly impacts</th></tr></thead>
       <tbody id="conurbTbody">
         
-        <tr><td>Greater London</td><td>63%</td><td>37%</td><td>8,133,323,303</td></tr>
+        <tr><td>Greater London</td><td>63%</td><td>37%</td><td>8,189,778,358</td></tr>
         
-        <tr><td>No conurbation</td><td>59%</td><td>41%</td><td>1,625,955,485</td></tr>
+        <tr><td>No conurbation</td><td>59%</td><td>41%</td><td>1,630,196,302</td></tr>
         
-        <tr><td>West Midlands</td><td>46%</td><td>54%</td><td>811,080,595</td></tr>
+        <tr><td>Greater Manchester</td><td>47%</td><td>53%</td><td>829,645,113</td></tr>
         
-        <tr><td>Greater Manchester</td><td>55%</td><td>45%</td><td>718,905,321</td></tr>
+        <tr><td>West Midlands</td><td>45%</td><td>55%</td><td>811,614,150</td></tr>
         
-        <tr><td>Greater Glasgow</td><td>47%</td><td>53%</td><td>373,530,025</td></tr>
+        <tr><td>Greater Glasgow</td><td>46%</td><td>54%</td><td>374,247,205</td></tr>
         
-        <tr><td>West Yorkshire</td><td>59%</td><td>41%</td><td>356,929,606</td></tr>
+        <tr><td>West Yorkshire</td><td>59%</td><td>41%</td><td>361,641,311</td></tr>
         
-        <tr><td>Liverpool</td><td>53%</td><td>47%</td><td>259,281,677</td></tr>
+        <tr><td>Liverpool</td><td>53%</td><td>47%</td><td>257,735,346</td></tr>
         
-        <tr><td>Tyneside</td><td>38%</td><td>62%</td><td>226,894,034</td></tr>
+        <tr><td>Tyneside</td><td>42%</td><td>58%</td><td>242,382,382</td></tr>
         
-        <tr><td>Sheffield</td><td>34%</td><td>66%</td><td>224,236,800</td></tr>
+        <tr><td>Sheffield</td><td>33%</td><td>67%</td><td>230,088,830</td></tr>
         
-        <tr><td>Cardiff</td><td>65%</td><td>35%</td><td>168,258,968</td></tr>
+        <tr><td>Cardiff</td><td>65%</td><td>35%</td><td>168,722,680</td></tr>
         
-        <tr><td>Edinburgh</td><td>56%</td><td>44%</td><td>151,752,381</td></tr>
+        <tr><td>Edinburgh</td><td>55%</td><td>45%</td><td>151,949,449</td></tr>
         
-        <tr><td>South Hampshire</td><td>58%</td><td>42%</td><td>124,549,870</td></tr>
+        <tr><td>South Hampshire</td><td>58%</td><td>42%</td><td>122,736,307</td></tr>
         
-        <tr><td>Bristol</td><td>45%</td><td>55%</td><td>109,763,404</td></tr>
+        <tr><td>Bristol</td><td>43%</td><td>57%</td><td>113,318,344</td></tr>
         
-        <tr><td>Nottingham</td><td>38%</td><td>62%</td><td>96,410,391</td></tr>
+        <tr><td>Nottingham</td><td>37%</td><td>63%</td><td>99,124,187</td></tr>
         
-        <tr><td>Brighton and Hove</td><td>63%</td><td>37%</td><td>68,097,597</td></tr>
+        <tr><td>Brighton and Hove</td><td>62%</td><td>38%</td><td>67,655,049</td></tr>
         
-        <tr><td>Coventry</td><td>75%</td><td>25%</td><td>66,275,131</td></tr>
+        <tr><td>Coventry</td><td>75%</td><td>25%</td><td>65,760,292</td></tr>
         
-        <tr><td>Reading</td><td>48%</td><td>52%</td><td>60,255,151</td></tr>
+        <tr><td>Reading</td><td>47%</td><td>53%</td><td>61,848,123</td></tr>
         
-        <tr><td>Leicester</td><td>56%</td><td>44%</td><td>55,614,133</td></tr>
+        <tr><td>Leicester</td><td>57%</td><td>43%</td><td>55,620,307</td></tr>
         
-        <tr><td>Kingston upon Hull</td><td>45%</td><td>55%</td><td>49,439,955</td></tr>
+        <tr><td>Kingston upon Hull</td><td>50%</td><td>50%</td><td>46,152,093</td></tr>
         
-        <tr><td>Stoke-on-Trent</td><td>62%</td><td>38%</td><td>43,441,247</td></tr>
+        <tr><td>Stoke-on-Trent</td><td>62%</td><td>38%</td><td>43,675,811</td></tr>
         
-        <tr><td>Teesside</td><td>74%</td><td>26%</td><td>36,722,812</td></tr>
+        <tr><td>Teesside</td><td>72%</td><td>28%</td><td>36,030,543</td></tr>
         
-        <tr><td>Bournemouth/Poole</td><td>66%</td><td>34%</td><td>34,102,690</td></tr>
+        <tr><td>Bournemouth/Poole</td><td>65%</td><td>35%</td><td>34,655,480</td></tr>
         
-        <tr><td>Swansea</td><td>69%</td><td>31%</td><td>27,194,579</td></tr>
+        <tr><td>Swansea</td><td>69%</td><td>31%</td><td>27,302,582</td></tr>
         
-        <tr><td>Birkenhead</td><td>70%</td><td>30%</td><td>24,855,723</td></tr>
+        <tr><td>Birkenhead</td><td>69%</td><td>31%</td><td>25,126,893</td></tr>
         
-        <tr><td>Southend On Sea</td><td>71%</td><td>29%</td><td>24,159,444</td></tr>
+        <tr><td>Southend On Sea</td><td>69%</td><td>31%</td><td>24,756,115</td></tr>
         
       </tbody>
     </table>
   </div>
 </main>
-<footer>Route 59 (Q2 2026) · Route Research · <a href="https://www.route.org.uk/methodology.php" style="color:inherit">Methodology</a></footer>
+<footer>Route 60 (Q3 2026) · Route Research · <a href="https://www.route.org.uk/methodology.php" style="color:inherit">Methodology</a></footer>
 <script>
 function paginate(tbodyId,pageSize){const tbody=document.getElementById(tbodyId);const rows=Array.from(tbody.rows);const total=rows.length;const pages=Math.ceil(total/pageSize);let cur=0;const wrap=document.createElement('div');wrap.className='pagination';const info=document.createElement('span');info.className='pagination-info';const btns=document.createElement('div');btns.className='pagination-btns';const prev=document.createElement('button');prev.className='page-btn';prev.textContent='← Prev';const next=document.createElement('button');next.className='page-btn';next.textContent='Next →';btns.append(prev,next);wrap.append(info,btns);tbody.closest('table').after(wrap);function render(){rows.forEach((r,i)=>r.style.display=(i>=cur*pageSize&&i<(cur+1)*pageSize)?'':'none');const from=cur*pageSize+1;const to=Math.min((cur+1)*pageSize,total);info.textContent=`Showing ${from}–${to} of ${total}`;prev.disabled=cur===0;next.disabled=cur===pages-1;}prev.onclick=()=>{cur--;render();};next.onclick=()=>{cur++;render();};render();}
 paginate('conurbTbody',10);
 const isDark=matchMedia('(prefers-color-scheme:dark)').matches;
 const gc=isDark?'rgba(255,255,255,.08)':'rgba(0,0,0,.07)';
 const tc=isDark?'rgba(255,255,255,.5)':'rgba(0,0,0,.45)';
-const CONURB_LABELS=["Greater London", "No conurbation", "West Midlands", "Greater Manchester", "Greater Glasgow", "West Yorkshire", "Liverpool", "Tyneside", "Sheffield", "Cardiff", "Edinburgh", "South Hampshire", "Bristol", "Nottingham", "Brighton and Hove", "Coventry", "Reading", "Leicester", "Kingston upon Hull", "Stoke-on-Trent", "Teesside", "Bournemouth/Poole", "Swansea", "Birkenhead", "Southend On Sea"];
-const CONURB_DATA_BY_TYPE={all:[8133, 1626, 811, 719, 374, 357, 259, 227, 224, 168, 152, 125, 110, 96, 68, 66, 60, 56, 49, 43, 37, 34, 27, 25, 24],classic:[5109, 961, 370, 392, 177, 211, 138, 87, 76, 109, 85, 72, 49, 37, 43, 50, 29, 31, 22, 27, 27, 22, 19, 17, 17],digital:[3024, 665, 441, 327, 197, 146, 121, 140, 149, 59, 67, 53, 61, 59, 25, 16, 31, 24, 27, 16, 10, 12, 9, 7, 7]};
+const CONURB_LABELS=["Greater London", "No conurbation", "Greater Manchester", "West Midlands", "Greater Glasgow", "West Yorkshire", "Liverpool", "Tyneside", "Sheffield", "Cardiff", "Edinburgh", "South Hampshire", "Bristol", "Nottingham", "Brighton and Hove", "Coventry", "Reading", "Leicester", "Kingston upon Hull", "Stoke-on-Trent", "Teesside", "Bournemouth/Poole", "Swansea", "Birkenhead", "Southend On Sea"];
+const CONURB_DATA_BY_TYPE={all:[8190, 1630, 830, 812, 374, 362, 258, 242, 230, 169, 152, 123, 113, 99, 68, 66, 62, 56, 46, 44, 36, 35, 27, 25, 25],classic:[5122, 955, 393, 367, 173, 212, 138, 101, 76, 109, 84, 71, 48, 36, 42, 49, 29, 32, 23, 27, 26, 23, 19, 17, 17],digital:[3068, 675, 437, 445, 201, 150, 120, 141, 154, 60, 68, 52, 65, 63, 26, 16, 33, 24, 23, 17, 10, 12, 9, 8, 8]};
 const conurbChart=new Chart(document.getElementById('chartConurb'),{
   type:'bar',
   data:{

@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Frame Explorer — Route 59</title>
+<title>Frame Explorer — Route 60</title>
 <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{--bg:#fff;--bg2:#f5f4f0;--text:#1a1a18;--text2:#5f5e5a;--text3:#888780;--border:rgba(0,0,0,0.1);--border2:rgba(0,0,0,0.18);--accent:#378ADD;--link:#333092;--logo-filter:invert(1);--r:8px}
+:root{--bg:#fff;--bg2:#f5f4f0;--text:#1a1a18;--text2:#5f5e5a;--text3:#888780;--border:rgba(0,0,0,0.1);--border2:rgba(0,0,0,0.18);--accent:#378ADD;--link:#333092;--logo-filter:none;--r:8px}
 @media(prefers-color-scheme:dark){:root{--link:#9A9CCD;--logo-filter:none;--bg:#1e1e1c;--bg2:#2a2a27;--text:#f0efeb;--text2:#b4b2a9;--text3:#888780;--border:rgba(255,255,255,0.08);--border2:rgba(255,255,255,0.16)}}
 body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.6}
 nav{background:var(--bg2);border-bottom:0.5px solid var(--border2);padding:0 2rem;display:flex;align-items:center;gap:0;position:sticky;top:0;z-index:1000;flex-wrap:wrap}
@@ -77,7 +77,7 @@ footer{border-top:0.5px solid var(--border);padding:1.5rem;font-size:12px;color:
 </head>
 <body>
 <nav>
-  <a class="nav-brand" href="../index.html"><img class="nav-logo" src="../assets/route-logo.png" alt="Route">Route 59</a>
+  <a class="nav-brand" href="../index.html"><img class="nav-logo" src="../assets/route_pink_logo.png" alt="Route">Route 60</a>
   <a class="nav-link" href="../index.html">Overview</a>
   <a class="nav-link" href="../environment/index.html">Environment</a>
   <a class="nav-link" href="../region/index.html">Region</a>
@@ -86,10 +86,11 @@ footer{border-top:0.5px solid var(--border);padding:1.5rem;font-size:12px;color:
   <a class="nav-link" href="../media-owner/index.html">Media Owner</a>
   <a class="nav-link active" href="index.html">Frames</a>
   <a class="nav-link" href="../planning-summary/index.html">Key Stats</a>
+  <a class="nav-link" href="https://www.route.org.uk" style="margin-left:auto">route.org.uk ↗</a>
 </nav>
 <main>
   <h1>Frame Explorer</h1>
-  <p class="subtitle">All Route 59 frames with location. Data: week in March 2026 · GB adults 15+</p>
+  <p class="subtitle">All Route 60 frames with location. Data: week in March 2026 · GB adults 15+</p>
 
   <div class="data-links">
     <a class="data-link" href="../data/frames.csv">frames.csv</a>
@@ -166,7 +167,7 @@ footer{border-top:0.5px solid var(--border);padding:1.5rem;font-size:12px;color:
     </div>
   </div>
 </main>
-<footer>Route 59 (Q2 2026) · Route Research · <a href="https://www.route.org.uk/methodology.php" style="color:inherit">Methodology</a></footer>
+<footer>Route 60 (Q3 2026) · Route Research · <a href="https://www.route.org.uk/methodology.php" style="color:inherit">Methodology</a></footer>
 
 <script>
 const PAGE_SIZE = 10;
@@ -210,13 +211,15 @@ async function init() {
     });
   });
 
-  // Default: 5th media owner in the alphabetically sorted list
+  // Default: first real media owner in the alphabetically sorted list (skip 'All' and blank)
   const ownerSel = document.getElementById('f-owner');
-  if (ownerSel.options.length > 5) ownerSel.selectedIndex = 1;
+  const firstOwnerIdx = Array.from(ownerSel.options).findIndex(o => o.value !== '__ALL__' && o.value !== '');
+  if (firstOwnerIdx > -1) ownerSel.selectedIndex = firstOwnerIdx;
 
   FILTERS.forEach(f => document.getElementById(f.id).addEventListener('change', applyFilters));
   document.getElementById('btn-prev').addEventListener('click', () => { page--; renderTable(); });
   document.getElementById('btn-next').addEventListener('click', () => { page++; renderTable(); });
+  window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', renderMap);
 
   document.getElementById('loading').style.display = 'none';
   document.getElementById('content').style.display = 'block';
@@ -300,6 +303,11 @@ function fitBoundsZoom(bounds, mapWidthPx, mapHeightPx) {
   return Math.min(Math.max(Math.min(zoomFor(mapHeightPx, latFraction), zoomFor(mapWidthPx, lonFraction)), MIN_ZOOM), MAX_ZOOM);
 }
 
+// Map basemap follows system light/dark mode, same as the page's CSS custom properties.
+function mapStyle() {
+  return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'carto-darkmatter' : 'carto-positron';
+}
+
 function renderMap() {
   const pts = filtered.filter(r => r.Latitude && r.Longitude);
   mapPoints = pts;
@@ -330,12 +338,12 @@ function renderMap() {
     lon: pts.map(r => r.Longitude),
     hoverinfo: 'none',
     marker: {
-      size: 6,
+      size: 8,
       color: pts.map(r => r.FrameTypeClassicDigital === 'Digital' ? '#FFDE6C' : '#EC098D'),
       opacity: 0.7,
     },
   }], {
-    map: { style: 'carto-darkmatter', center: { lat: centerLat, lon: centerLon }, zoom },
+    map: { style: mapStyle(), center: { lat: centerLat, lon: centerLon }, zoom },
     margin: { t: 0, r: 0, b: 0, l: 0 },
     paper_bgcolor: 'transparent',
   }, { responsive: true }).then(gd => {
