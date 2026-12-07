@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Route Q3 2026 (R60) — Fixed Inventory Map</title>
+<meta name="description" content="Interactive map of all fixed Route out of home frame inventory in Great Britain, Route 60 (Q3 2026), filterable by region, media owner and environment.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Route Q3 2026 (R60) — Fixed Inventory Map",
+  "description": "Locations of all fixed (non-transit) GB out of home frames measured by Route, Route 60 (Q3 2026).",
+  "creator": {"@type": "Organization", "name": "Route Research", "url": "https://www.route.org.uk"},
+  "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "/data/fixed-frames.json"}]
+}
+</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/maplibre-gl/4.7.1/maplibre-gl.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/maplibre-gl/4.7.1/maplibre-gl.js"></script>
+<style>
+/* Route brand styling (not the Latest Data site styling): this page is shown inside an
+   iframe on route.org.uk/inventory.php, so it has no nav bar and no dark mode. */
+:root{--brand:#C6006F;--text:#333;--muted:#666;--border:#d9d9d9;--bg:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:15px;line-height:1.45}
+.wrap{max-width:1200px;margin:0 auto;padding:16px}
+
+.head{display:grid;grid-template-columns:1fr 260px;gap:24px;align-items:start}
+.head h1{color:var(--brand);font-size:34px;line-height:1.15;margin:0 0 14px;text-align:center}
+.head p{margin:0 0 10px}
+.side-top{text-align:center}
+.side-top img{width:180px;height:auto;display:block;margin:0 auto 18px}
+.kpi-label{color:var(--brand);font-size:22px}
+.kpi-value{font-size:28px;margin-top:2px}
+
+.main{display:grid;grid-template-columns:1fr 260px;gap:24px;margin-top:12px}
+#map-wrap{position:relative;height:680px;border:1px solid var(--border)}
+#map{position:absolute;inset:0}
+.ctrl{margin-bottom:22px}
+.ctrl label{display:block;font-weight:600;margin-bottom:4px}
+.ctrl select{width:100%;padding:5px 6px;font-size:14px;border:1px solid #999;border-radius:2px;background:#fff}
+.legend h3{font-size:15px;margin:0 0 8px}
+.legend-item{display:flex;align-items:center;gap:8px;padding:3px 0;cursor:pointer;user-select:none;font-size:14px}
+.legend-item.off{opacity:.35}
+.swatch{width:16px;height:16px;flex:none;border:1px solid rgba(0,0,0,.35)}
+.legend-item:hover{background:#f3f3f3}
+.legend-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.legend-reset{font-size:12px;color:var(--brand);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline}
+
+/* max-width so long site addresses wrap instead of running off the map */
+#frame-tooltip{position:absolute;display:none;pointer-events:none;background:#fff;border:1px solid #ccc;box-shadow:0 2px 8px rgba(0,0,0,.18);padding:10px 12px;font-size:13px;z-index:10;min-width:260px;max-width:380px}
+.ft-row{display:grid;grid-template-columns:110px 1fr;gap:8px;padding:1px 0}
+.ft-label{color:var(--muted)}
+.ft-value{font-weight:600;overflow-wrap:anywhere}
+
+h2{font-size:22px;font-weight:400;margin:20px 0 6px}
+.table-wrap{overflow-x:auto}
+table{width:100%;min-width:900px;border-collapse:collapse;font-size:13px}
+th{text-align:left;font-weight:600;border-bottom:1px solid var(--border);padding:4px 8px;white-space:nowrap}
+td{padding:3px 8px;border-bottom:1px solid #eee;white-space:nowrap;line-height:1.3}
+.pager{display:flex;gap:12px;align-items:center;margin-top:10px;font-size:13px;color:var(--muted)}
+.pager button{padding:4px 10px;font-size:13px;cursor:pointer}
+.error{color:#a00}
+
+@media (max-width:860px){
+  .head,.main{grid-template-columns:1fr}
+  .head h1{font-size:26px}
+  #map-wrap{height:480px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="head">
+    <div>
+      <h1>Route <span class="js-quarter">Q3 2026</span> (<span class="js-rel">R60</span>)<br>Fixed Inventory Map</h1>
+      <p>This interactive dashboard shows the exact locations of all fixed Route out of home frame inventory in Great Britain, allowing users to explore ad placements with ease. Users can filter the displayed Route inventory by region, media owner and environment.</p>
+      <p>Note: The dashboard includes inventory from Route <span class="js-rel">R60</span> (<span class="js-quarter">Q3 2026</span>).</p>
+    </div>
+    <div class="side-top">
+      <img src="../assets/route_pink_logo.png" alt="Route">
+      <div class="kpi-label">Number of Frames:</div>
+      <div class="kpi-value" id="kpi-frames">–</div>
+    </div>
+  </div>
+
+  <div class="main">
+    <div id="map-wrap"><div id="map"></div><div id="frame-tooltip"></div></div>
+    <aside>
+      <!-- The initial option must keep value="__ALL__": without it the first change event reads "(All)" as a real region. -->
+      <div class="ctrl"><label for="f-region">Barb Region</label><select id="f-region"><option value="__ALL__">(All)</option></select></div>
+      <div class="ctrl"><label for="f-owner">Media Owner Name</label><select id="f-owner"><option value="__ALL__">(All)</option></select></div>
+      <div class="legend">
+        <div class="legend-head"><h3>Environment Description</h3><button id="legend-reset" class="legend-reset" hidden>Show all</button></div>
+        <div id="legend"></div>
+      </div>
+    </aside>
+  </div>
+
+  <h2>Frame Inventory</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Frame ID</th><th>Barb Region</th><th>Conurbation</th><th>Environment Description</th><th>Media Owner Name</th><th>Dimension Code</th></tr></thead>
+      <tbody id="tbody"><tr><td colspan="6">Loading frames…</td></tr></tbody>
+    </table>
+  </div>
+  <div class="pager">
+    <button id="btn-prev">‹ Prev</button>
+    <button id="btn-next">Next ›</button>
+    <span id="table-info"></span>
+  </div>
+
+</div>
+
+<script>
+// Tableau 10 palette, in the same order as the old Tableau legend. Keys must match
+// FIXED_ENVIRONMENTS in build_release.py.
+const ENV_COLORS = {
+  'Motorway service stations': '#4E79A7',
+  'Rail Station': '#F28E2B',
+  'Roadside (Inventory with a vehicular audience)': '#E15759',
+  'Shopping centre (exterior)': '#76B7B2',
+  'Shopping centres (interior)': '#59A14F',
+  'Supermarket (exterior)': '#EDC948',
+  'UndergroundStation-Glasgow': '#B07AA1',
+  'UndergroundStation-London': '#FF9DA7',
+};
+const FILTERS = [
+  { id: 'f-region', col: 'BarbRegion_Name', prop: 'r' },
+  { id: 'f-owner',  col: 'MediaOwnerName',  prop: 'o' },
+];
+const BASEMAP = 'https://tiles.openfreemap.org/styles/liberty';
+const GB_BOUNDS = [[-8.6, 49.8], [2.0, 59.0]];
+const PAGE_SIZE = 10;
+// Per-release cache-buster for the data file.
+const DATA_URL = '../data/fixed-frames.json?v=60';
+
+let ALL = [], filtered = [], page = 0, geojson = null;
+// Empty = all environments shown; otherwise only the selected ones.
+const selectedEnvs = new Set();
+
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+const map = new maplibregl.Map({
+  container: 'map',
+  style: BASEMAP,
+  bounds: GB_BOUNDS,
+  fitBoundsOptions: { padding: 20 },
+  attributionControl: { compact: true },
+});
+map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-left');
+
+// Start the data download in parallel with the basemap rather than after it.
+// cache: 'no-cache' makes the browser check with the server every time (a cheap
+// "not modified" reply when nothing changed). Safari has been seen keeping an old copy
+// of the whole iframe page, so the release/quarter labels are also refreshed from the
+// data file below — even a stale page then shows the current release's frames and title.
+const dataReady = fetch(DATA_URL, { cache: 'no-cache' })
+  .then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
+  .then(data => {
+    const idx = Object.fromEntries(data.columns.map((c, i) => [c, i]));
+    ALL = data.rows.map(a => ({
+      FrameID: a[idx.FrameID],
+      BarbRegion_Name: a[idx.BarbRegion_Name],
+      Conurbation_Name: a[idx.Conurbation_Name],
+      EnvironmentDescription: a[idx.EnvironmentDescription],
+      MediaOwnerName: a[idx.MediaOwnerName],
+      Address: a[idx.Address],
+      Dimension_Code_Description: a[idx.Dimension_Code_Description],
+      Latitude: a[idx.Latitude],
+      Longitude: a[idx.Longitude],
+    // Number.isFinite, not a truthiness check: 0.0 is a real longitude (Greenwich meridian).
+    })).filter(r => Number.isFinite(r.Latitude) && Number.isFinite(r.Longitude));
+
+    if (data.quarter) document.querySelectorAll('.js-quarter').forEach(el => { el.textContent = data.quarter; });
+    if (data.release) document.querySelectorAll('.js-rel').forEach(el => { el.textContent = data.release.replace('Route ', 'R'); });
+
+    // Big categories first, so small ones are drawn on top and stay visible.
+    const envCount = {};
+    ALL.forEach(r => { envCount[r.EnvironmentDescription] = (envCount[r.EnvironmentDescription] || 0) + 1; });
+    ALL.sort((a, b) => envCount[b.EnvironmentDescription] - envCount[a.EnvironmentDescription]);
+
+    geojson = {
+      type: 'FeatureCollection',
+      features: ALL.map((r, i) => ({
+        type: 'Feature',
+        geometry: { type: 'Point', coordinates: [r.Longitude, r.Latitude] },
+        properties: { i, e: r.EnvironmentDescription, r: r.BarbRegion_Name, o: r.MediaOwnerName },
+      })),
+    };
+  });
+
+Promise.all([dataReady, new Promise(res => map.once('load', res))]).then(() => {
+  buildLegend();
+  FILTERS.forEach(f => document.getElementById(f.id).addEventListener('change', () => applyFilters(true)));
+  document.getElementById('btn-prev').addEventListener('click', () => { page--; renderTable(); });
+  document.getElementById('btn-next').addEventListener('click', () => { page++; renderTable(); });
+  addFramesLayer();
+  bindHover();
+  applyFilters(false);
+}).catch(err => {
+  console.error(err);
+  document.getElementById('tbody').innerHTML =
+    '<tr><td colspan="6" class="error">Sorry, the inventory data could not be loaded. Please refresh the page to try again.</td></tr>';
+});
+
+function addFramesLayer() {
+  if (map.getSource('frames')) return;
+  map.addSource('frames', { type: 'geojson', data: geojson });
+  map.addLayer({
+    id: 'frames',
+    type: 'circle',
+    source: 'frames',
+    paint: {
+      'circle-color': ['match', ['get', 'e'], ...Object.entries(ENV_COLORS).flat(), '#999'],
+      'circle-radius': ['interpolate', ['linear'], ['zoom'], 4, 2.2, 8, 4, 12, 6, 15, 9],
+      'circle-opacity': 0.9,
+      'circle-stroke-color': '#3a3a3a',
+      'circle-stroke-width': 0.6,
+      'circle-stroke-opacity': 0.7,
+    },
+  });
+  map.setFilter('frames', layerFilter());
+}
+
+function buildLegend() {
+  const el = document.getElementById('legend');
+  el.innerHTML = Object.entries(ENV_COLORS).map(([env, c]) =>
+    `<div class="legend-item" data-env="${esc(env)}"><span class="swatch" style="background:${c}"></span>${esc(env)}</div>`
+  ).join('');
+  // First click shows only that environment; further clicks add/remove; emptying the selection shows all.
+  el.querySelectorAll('.legend-item').forEach(item => item.addEventListener('click', () => {
+    const env = item.dataset.env;
+    selectedEnvs.has(env) ? selectedEnvs.delete(env) : selectedEnvs.add(env);
+    updateLegend();
+    applyFilters(false);
+  }));
+  document.getElementById('legend-reset').addEventListener('click', () => {
+    selectedEnvs.clear();
+    updateLegend();
+    applyFilters(false);
+  });
+}
+
+function updateLegend() {
+  document.querySelectorAll('.legend-item').forEach(item =>
+    item.classList.toggle('off', selectedEnvs.size > 0 && !selectedEnvs.has(item.dataset.env)));
+  document.getElementById('legend-reset').hidden = selectedEnvs.size === 0;
+}
+
+function currentState() {
+  const s = {};
+  FILTERS.forEach(f => { const v = document.getElementById(f.id).value; s[f.col] = (!v || v === '__ALL__') ? null : v; });
+  return s;
+}
+
+// The map filters on the GPU side via a layer filter, so nothing is re-uploaded on each change.
+function layerFilter() {
+  const s = currentState();
+  const parts = ['all'];
+  FILTERS.forEach(f => { if (s[f.col] !== null) parts.push(['==', ['get', f.prop], s[f.col]]); });
+  if (selectedEnvs.size) parts.push(['in', ['get', 'e'], ['literal', [...selectedEnvs]]]);
+  return parts.length > 1 ? parts : null;
+}
+
+function applyFilters(refit) {
+  const state = currentState();
+  const envOk = r => selectedEnvs.size === 0 || selectedEnvs.has(r.EnvironmentDescription);
+
+  // Each dropdown only offers values that exist under the other active filters.
+  FILTERS.forEach(f => {
+    const sel = document.getElementById(f.id);
+    const vals = new Set();
+    ALL.forEach(r => {
+      if (envOk(r) && FILTERS.every(g => g.col === f.col || state[g.col] === null || r[g.col] === state[g.col])) vals.add(r[f.col]);
+    });
+    sel.innerHTML = '';
+    sel.add(new Option('(All)', '__ALL__'));
+    [...vals].filter(Boolean).sort((a, b) => a.localeCompare(b)).forEach(v => sel.add(new Option(v, v)));
+    if (state[f.col] !== null && vals.has(state[f.col])) sel.value = state[f.col];
+    else state[f.col] = null;
+  });
+
+  filtered = ALL.filter(r => envOk(r) && FILTERS.every(f => state[f.col] === null || r[f.col] === state[f.col]));
+  document.getElementById('kpi-frames').textContent = new Set(filtered.map(r => r.FrameID)).size.toLocaleString();
+
+  if (map.getLayer('frames')) map.setFilter('frames', layerFilter());
+  if (refit) fitTo(state);
+  page = 0;
+  renderTable();
+}
+
+// Running min/max in one loop: Math.min(...array) overflows the call stack on big arrays.
+function fitTo(state) {
+  if (filtered.length === 0 || FILTERS.every(f => state[f.col] === null)) {
+    map.fitBounds(GB_BOUNDS, { padding: 20 });
+    return;
+  }
+  let minLat = Infinity, maxLat = -Infinity, minLon = Infinity, maxLon = -Infinity;
+  for (const r of filtered) {
+    if (r.Latitude < minLat) minLat = r.Latitude;
+    if (r.Latitude > maxLat) maxLat = r.Latitude;
+    if (r.Longitude < minLon) minLon = r.Longitude;
+    if (r.Longitude > maxLon) maxLon = r.Longitude;
+  }
+  map.fitBounds([[minLon, minLat], [maxLon, maxLat]], { padding: 40, maxZoom: 14 });
+}
+
+function bindHover() {
+  const tip = document.getElementById('frame-tooltip');
+  const wrap = document.getElementById('map-wrap');
+  const fmt = n => n.toFixed(3);
+  map.on('mousemove', 'frames', e => {
+    const f = e.features && e.features[e.features.length - 1];
+    const r = f && ALL[f.properties.i];
+    if (!r) return;
+    map.getCanvas().style.cursor = 'pointer';
+    tip.innerHTML = `
+      <div class="ft-row"><span class="ft-label">Frame ID:</span><span class="ft-value">${esc(r.FrameID)}</span></div>
+      <div class="ft-row"><span class="ft-label">Address:</span><span class="ft-value">${esc(r.Address || '—')}</span></div>
+      <div class="ft-row"><span class="ft-label">Environment:</span><span class="ft-value">${esc(r.EnvironmentDescription)}</span></div>
+      <div class="ft-row"><span class="ft-label">Media Owner:</span><span class="ft-value">${esc(r.MediaOwnerName || '—')}</span></div>
+      <div class="ft-row"><span class="ft-label">Coordinates:</span><span class="ft-value">${fmt(r.Latitude)}, ${fmt(r.Longitude)}</span></div>`;
+    const rect = wrap.getBoundingClientRect();
+    tip.style.visibility = 'hidden'; tip.style.display = 'block';
+    let left = e.point.x + 14, top = e.point.y + 14;
+    if (left + tip.offsetWidth > rect.width) left = e.point.x - tip.offsetWidth - 14;
+    if (top + tip.offsetHeight > rect.height) top = e.point.y - tip.offsetHeight - 14;
+    tip.style.left = Math.max(0, left) + 'px';
+    tip.style.top = Math.max(0, top) + 'px';
+    tip.style.visibility = 'visible';
+  });
+  map.on('mouseleave', 'frames', () => { tip.style.display = 'none'; map.getCanvas().style.cursor = ''; });
+}
+
+function renderTable() {
+  const start = page * PAGE_SIZE, end = Math.min(start + PAGE_SIZE, filtered.length);
+  document.getElementById('tbody').innerHTML = filtered.slice(start, end).map(r => `<tr>
+    <td>${esc(r.FrameID)}</td><td>${esc(r.BarbRegion_Name || '—')}</td><td>${esc(r.Conurbation_Name || 'No conurbation')}</td>
+    <td>${esc(r.EnvironmentDescription)}</td><td>${esc(r.MediaOwnerName || '—')}</td><td>${esc(r.Dimension_Code_Description || '—')}</td></tr>`).join('');
+  document.getElementById('table-info').textContent = filtered.length === 0
+    ? 'No frames match the selected filters'
+    : `Showing ${(start + 1).toLocaleString()}–${end.toLocaleString()} of ${filtered.length.toLocaleString()} frames`;
+  document.getElementById('btn-prev').disabled = page === 0;
+  document.getElementById('btn-next').disabled = end >= filtered.length;
+}
+</script>
+</body>
+</html>
