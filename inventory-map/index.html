@@ -12,7 +12,7 @@
   "name": "Route Q3 2026 (R60) — Fixed Inventory Map",
   "description": "Locations of all fixed (non-transit) GB out of home frames measured by Route, Route 60 (Q3 2026).",
   "creator": {"@type": "Organization", "name": "Route Research", "url": "https://www.route.org.uk"},
-  "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "/data/fixed-frames.json"}]
+  "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "../data/fixed-frames.json"}]
 }
 </script>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/maplibre-gl/4.7.1/maplibre-gl.css">
@@ -58,8 +58,9 @@ h2{font-size:22px;font-weight:400;margin:20px 0 6px}
 table{width:100%;min-width:900px;border-collapse:collapse;font-size:13px}
 th{text-align:left;font-weight:600;border-bottom:1px solid var(--border);padding:4px 8px;white-space:nowrap}
 td{padding:3px 8px;border-bottom:1px solid #eee;white-space:nowrap;line-height:1.3}
-.pager{display:flex;gap:12px;align-items:center;margin-top:10px;font-size:13px;color:var(--muted)}
+.pager{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:10px;font-size:13px;color:var(--muted)}
 .pager button{padding:4px 10px;font-size:13px;cursor:pointer}
+.pager .btn-download{margin-left:auto}
 .error{color:#a00}
 
 @media (max-width:860px){
@@ -109,6 +110,7 @@ td{padding:3px 8px;border-bottom:1px solid #eee;white-space:nowrap;line-height:1
     <button id="btn-prev">‹ Prev</button>
     <button id="btn-next">Next ›</button>
     <span id="table-info"></span>
+    <button id="btn-download" class="btn-download" disabled>Download CSV</button>
   </div>
 
 </div>
@@ -137,6 +139,8 @@ const PAGE_SIZE = 10;
 const DATA_URL = '../data/fixed-frames.json?v=60';
 
 let ALL = [], filtered = [], page = 0, geojson = null;
+// Release tag for the download file name; refreshed from the data file like the labels.
+let releaseTag = 'R60';
 // Empty = all environments shown; otherwise only the selected ones.
 const selectedEnvs = new Set();
 
@@ -174,7 +178,8 @@ const dataReady = fetch(DATA_URL, { cache: 'no-cache' })
     })).filter(r => Number.isFinite(r.Latitude) && Number.isFinite(r.Longitude));
 
     if (data.quarter) document.querySelectorAll('.js-quarter').forEach(el => { el.textContent = data.quarter; });
-    if (data.release) document.querySelectorAll('.js-rel').forEach(el => { el.textContent = data.release.replace('Route ', 'R'); });
+    if (data.release) releaseTag = data.release.replace('Route ', 'R');
+    document.querySelectorAll('.js-rel').forEach(el => { el.textContent = releaseTag; });
 
     // Big categories first, so small ones are drawn on top and stay visible.
     const envCount = {};
@@ -196,6 +201,7 @@ Promise.all([dataReady, new Promise(res => map.once('load', res))]).then(() => {
   FILTERS.forEach(f => document.getElementById(f.id).addEventListener('change', () => applyFilters(true)));
   document.getElementById('btn-prev').addEventListener('click', () => { page--; renderTable(); });
   document.getElementById('btn-next').addEventListener('click', () => { page++; renderTable(); });
+  document.getElementById('btn-download').addEventListener('click', downloadCsv);
   addFramesLayer();
   bindHover();
   applyFilters(false);
@@ -344,6 +350,39 @@ function renderTable() {
     : `Showing ${(start + 1).toLocaleString()}–${end.toLocaleString()} of ${filtered.length.toLocaleString()} frames`;
   document.getElementById('btn-prev').disabled = page === 0;
   document.getElementById('btn-next').disabled = end >= filtered.length;
+  document.getElementById('btn-download').disabled = filtered.length === 0;
+}
+
+// Download the frames matching the current filters as CSV. Built in the browser from the
+// already-loaded data, only when clicked, so it adds nothing to page load.
+const CSV_COLUMNS = [
+  ['Frame ID', 'FrameID'], ['Barb Region', 'BarbRegion_Name'], ['Conurbation', 'Conurbation_Name'],
+  ['Environment Description', 'EnvironmentDescription'], ['Media Owner Name', 'MediaOwnerName'],
+  ['Address', 'Address'], ['Dimension Code', 'Dimension_Code_Description'],
+  ['Latitude', 'Latitude'], ['Longitude', 'Longitude'],
+];
+function csvCell(v) {
+  if (v === null || v === undefined) return '';
+  if (typeof v === 'number') return String(v);
+  let s = String(v);
+  // Stop spreadsheet apps from treating text that starts with = + - @ as a formula.
+  if (/^[=+\-@]/.test(s)) s = "'" + s;
+  return /[",\r\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
+}
+function downloadCsv() {
+  if (filtered.length === 0) return;
+  const lines = [CSV_COLUMNS.map(c => csvCell(c[0])).join(',')];
+  for (const r of filtered) lines.push(CSV_COLUMNS.map(c => csvCell(r[c[1]])).join(','));
+  // BOM so Excel reads accented characters in addresses as UTF-8.
+  const blob = new Blob(['\ufeff' + lines.join('\r\n') + '\r\n'], { type: 'text/csv;charset=utf-8' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = `route-fixed-inventory-${releaseTag}.csv`;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 </script>
 </body>
