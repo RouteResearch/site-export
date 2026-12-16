@@ -1,42 +1,42 @@
 [
   {
     "demographic": "All Adults",
-    "reach": 53891802,
+    "reach": 53888467,
     "cover_pct": 96.94
   },
   {
     "demographic": "Main Shopper",
-    "reach": 43200179,
+    "reach": 43198968,
     "cover_pct": 96.96
   },
   {
     "demographic": "ABC1",
-    "reach": 30168434,
-    "cover_pct": 97.74
+    "reach": 30159813,
+    "cover_pct": 97.71
   },
   {
     "demographic": "C2DE",
-    "reach": 23723368,
-    "cover_pct": 95.95
+    "reach": 23728654,
+    "cover_pct": 95.97
   },
   {
     "demographic": "All Adults 55+",
-    "reach": 20512362,
-    "cover_pct": 96.1
+    "reach": 20518824,
+    "cover_pct": 96.13
   },
   {
     "demographic": "All Adults 35-54",
-    "reach": 16819348,
-    "cover_pct": 97.65
+    "reach": 16821407,
+    "cover_pct": 97.66
   },
   {
     "demographic": "All Adults 15-34",
-    "reach": 16560091,
-    "cover_pct": 97.29
+    "reach": 16548235,
+    "cover_pct": 97.22
   },
   {
     "demographic": "Main Shopper with children",
-    "reach": 12708070,
-    "cover_pct": 97.52
+    "reach": 12701224,
+    "cover_pct": 97.47
   }
 ]

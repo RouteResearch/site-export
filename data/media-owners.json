@@ -1,40 +1,40 @@
 [
   {
     "media_owner": "Global",
-    "frames": 228414,
-    "classic_frames": 223219,
-    "digital_frames": 5195,
+    "frames": 242504,
+    "classic_frames": 237112,
+    "digital_frames": 5392,
     "regions": 13,
     "environments": 8
   },
   {
     "media_owner": "KBH",
-    "frames": 58854,
-    "classic_frames": 58854,
+    "frames": 59646,
+    "classic_frames": 59646,
     "digital_frames": 0,
     "regions": 9,
     "environments": 2
   },
   {
     "media_owner": "JCDecaux",
-    "frames": 28457,
-    "classic_frames": 23513,
-    "digital_frames": 4944,
+    "frames": 28435,
+    "classic_frames": 23326,
+    "digital_frames": 5109,
     "regions": 13,
     "environments": 5
   },
   {
     "media_owner": "Bauer Media Outdoor",
-    "frames": 28000,
-    "classic_frames": 22137,
-    "digital_frames": 5863,
+    "frames": 27778,
+    "classic_frames": 21525,
+    "digital_frames": 6253,
     "regions": 13,
     "environments": 5
   },
   {
     "media_owner": "Bay Media",
-    "frames": 11369,
-    "classic_frames": 11369,
+    "frames": 11435,
+    "classic_frames": 11435,
     "digital_frames": 0,
     "regions": 9,
     "environments": 2
@@ -57,59 +57,59 @@
   },
   {
     "media_owner": "i-Media Advertising",
-    "frames": 1575,
+    "frames": 1570,
     "classic_frames": 722,
-    "digital_frames": 853,
-    "regions": 13,
-    "environments": 2
-  },
-  {
-    "media_owner": "Alight Media",
-    "frames": 1542,
-    "classic_frames": 678,
-    "digital_frames": 864,
+    "digital_frames": 848,
     "regions": 13,
     "environments": 2
   },
   {
     "media_owner": "Gb Outdoor Ltd",
-    "frames": 1486,
-    "classic_frames": 1443,
-    "digital_frames": 43,
+    "frames": 1541,
+    "classic_frames": 1502,
+    "digital_frames": 39,
     "regions": 12,
     "environments": 2
   },
   {
+    "media_owner": "Alight Media",
+    "frames": 1540,
+    "classic_frames": 678,
+    "digital_frames": 862,
+    "regions": 13,
+    "environments": 2
+  },
+  {
     "media_owner": "Fernbank",
-    "frames": 937,
-    "classic_frames": 937,
+    "frames": 943,
+    "classic_frames": 943,
     "digital_frames": 0,
     "regions": 2,
     "environments": 1
   },
   {
     "media_owner": "Coop",
-    "frames": 842,
+    "frames": 840,
     "classic_frames": 0,
-    "digital_frames": 842,
+    "digital_frames": 840,
     "regions": 13,
     "environments": 1
   },
   {
-    "media_owner": "Ocean Outdoor",
-    "frames": 600,
-    "classic_frames": 87,
-    "digital_frames": 513,
-    "regions": 11,
-    "environments": 3
-  },
-  {
     "media_owner": "Build",
-    "frames": 559,
-    "classic_frames": 558,
+    "frames": 572,
+    "classic_frames": 571,
     "digital_frames": 1,
     "regions": 10,
     "environments": 1
+  },
+  {
+    "media_owner": "Ocean Outdoor",
+    "frames": 567,
+    "classic_frames": 87,
+    "digital_frames": 480,
+    "regions": 11,
+    "environments": 3
   },
   {
     "media_owner": "Pop Art media Group",
@@ -121,34 +121,18 @@
   },
   {
     "media_owner": "Limited Space",
-    "frames": 539,
+    "frames": 540,
     "classic_frames": 439,
-    "digital_frames": 100,
+    "digital_frames": 101,
     "regions": 11,
     "environments": 1
   },
   {
     "media_owner": "Hi! Street Digital",
-    "frames": 486,
+    "frames": 480,
     "classic_frames": 0,
-    "digital_frames": 486,
+    "digital_frames": 480,
     "regions": 12,
-    "environments": 1
-  },
-  {
-    "media_owner": "Route Media",
-    "frames": 390,
-    "classic_frames": 356,
-    "digital_frames": 34,
-    "regions": 4,
-    "environments": 2
-  },
-  {
-    "media_owner": "Adframe",
-    "frames": 314,
-    "classic_frames": 314,
-    "digital_frames": 0,
-    "regions": 11,
     "environments": 1
   },
   {
@@ -157,6 +141,14 @@
     "classic_frames": 225,
     "digital_frames": 63,
     "regions": 1,
+    "environments": 1
+  },
+  {
+    "media_owner": "Adframe",
+    "frames": 281,
+    "classic_frames": 281,
+    "digital_frames": 0,
+    "regions": 9,
     "environments": 1
   },
   {
@@ -169,11 +161,27 @@
   },
   {
     "media_owner": "Global Street Art",
-    "frames": 168,
-    "classic_frames": 168,
+    "frames": 171,
+    "classic_frames": 171,
     "digital_frames": 0,
     "regions": 9,
     "environments": 2
+  },
+  {
+    "media_owner": "Smart Outdoor",
+    "frames": 137,
+    "classic_frames": 0,
+    "digital_frames": 137,
+    "regions": 10,
+    "environments": 2
+  },
+  {
+    "media_owner": "Elonex Outdoor Media",
+    "frames": 136,
+    "classic_frames": 0,
+    "digital_frames": 136,
+    "regions": 10,
+    "environments": 3
   },
   {
     "media_owner": "Jolt",
@@ -184,14 +192,6 @@
     "environments": 1
   },
   {
-    "media_owner": "Smart Outdoor",
-    "frames": 125,
-    "classic_frames": 0,
-    "digital_frames": 125,
-    "regions": 10,
-    "environments": 2
-  },
-  {
     "media_owner": "Reach Passengers",
     "frames": 124,
     "classic_frames": 0,
@@ -200,36 +200,36 @@
     "environments": 1
   },
   {
-    "media_owner": "Elonex Outdoor Media",
-    "frames": 124,
-    "classic_frames": 0,
-    "digital_frames": 124,
-    "regions": 10,
-    "environments": 3
-  },
-  {
     "media_owner": "Boomerang Media",
-    "frames": 113,
-    "classic_frames": 6,
-    "digital_frames": 107,
-    "regions": 8,
+    "frames": 98,
+    "classic_frames": 8,
+    "digital_frames": 90,
+    "regions": 10,
     "environments": 1
   },
   {
     "media_owner": "Mural Republic",
-    "frames": 95,
-    "classic_frames": 95,
+    "frames": 96,
+    "classic_frames": 96,
     "digital_frames": 0,
     "regions": 9,
     "environments": 2
   },
   {
     "media_owner": "BackLite UK",
-    "frames": 84,
+    "frames": 94,
     "classic_frames": 0,
-    "digital_frames": 84,
+    "digital_frames": 94,
     "regions": 1,
     "environments": 3
+  },
+  {
+    "media_owner": "Route Media",
+    "frames": 69,
+    "classic_frames": 36,
+    "digital_frames": 33,
+    "regions": 1,
+    "environments": 1
   },
   {
     "media_owner": "Out of Hand (Maximus)",
@@ -241,18 +241,10 @@
   },
   {
     "media_owner": "Open Media",
-    "frames": 35,
+    "frames": 36,
     "classic_frames": 4,
-    "digital_frames": 31,
+    "digital_frames": 32,
     "regions": 8,
-    "environments": 2
-  },
-  {
-    "media_owner": "Crystal Clear Media",
-    "frames": 17,
-    "classic_frames": 0,
-    "digital_frames": 17,
-    "regions": 3,
     "environments": 2
   },
   {
@@ -264,19 +256,19 @@
     "environments": 1
   },
   {
+    "media_owner": "EOM DOOH LTD",
+    "frames": 7,
+    "classic_frames": 0,
+    "digital_frames": 7,
+    "regions": 3,
+    "environments": 1
+  },
+  {
     "media_owner": "Maxx Media",
     "frames": 7,
     "classic_frames": 0,
     "digital_frames": 7,
     "regions": 4,
-    "environments": 1
-  },
-  {
-    "media_owner": "EOM DOOH LTD",
-    "frames": 6,
-    "classic_frames": 0,
-    "digital_frames": 6,
-    "regions": 3,
     "environments": 1
   },
   {

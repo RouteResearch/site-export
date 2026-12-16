@@ -354,12 +354,6 @@
     "region": "Midlands"
   },
   {
-    "media_owner": "Boomerang Media",
-    "environment": "Shopping centres (interior)",
-    "ft": "Digital",
-    "region": "Midlands"
-  },
-  {
     "media_owner": "Hi! Street Digital",
     "environment": "Roadside (Inventory with a vehicular audience)",
     "ft": "Digital",
@@ -441,7 +435,7 @@
     "media_owner": "Boomerang Media",
     "environment": "Shopping centres (interior)",
     "ft": "Digital",
-    "region": "London"
+    "region": "Midlands"
   },
   {
     "media_owner": "Hi! Street Digital",
@@ -495,6 +489,18 @@
     "media_owner": "Boomerang Media",
     "environment": "Shopping centres (interior)",
     "ft": "Digital",
+    "region": "London"
+  },
+  {
+    "media_owner": "Boomerang Media",
+    "environment": "Shopping centres (interior)",
+    "ft": "Digital",
+    "region": "North East"
+  },
+  {
+    "media_owner": "Boomerang Media",
+    "environment": "Shopping centres (interior)",
+    "ft": "Digital",
     "region": "Yorkshire"
   },
   {
@@ -526,18 +532,6 @@
     "environment": "Rail Station",
     "ft": "Digital",
     "region": "West"
-  },
-  {
-    "media_owner": "Route Media",
-    "environment": "Rail Station",
-    "ft": "Digital",
-    "region": "Wales"
-  },
-  {
-    "media_owner": "Route Media",
-    "environment": "Rail Station",
-    "ft": "Digital",
-    "region": "North West"
   },
   {
     "media_owner": "JCDecaux",
@@ -669,6 +663,12 @@
     "media_owner": "Boomerang Media",
     "environment": "Shopping centres (interior)",
     "ft": "Digital",
+    "region": "North Scotland"
+  },
+  {
+    "media_owner": "Boomerang Media",
+    "environment": "Shopping centres (interior)",
+    "ft": "Digital",
     "region": "East Of England"
   },
   {
@@ -690,12 +690,6 @@
     "region": "London"
   },
   {
-    "media_owner": "Route Media",
-    "environment": "Rail Station",
-    "ft": "Classic",
-    "region": "Wales"
-  },
-  {
     "media_owner": "Bauer Media Outdoor",
     "environment": "Shopping centres (interior)",
     "ft": "Digital",
@@ -754,6 +748,12 @@
     "environment": "Shopping centres (interior)",
     "ft": "Digital",
     "region": "North West"
+  },
+  {
+    "media_owner": "Bauer Media Outdoor",
+    "environment": "Shopping centres (interior)",
+    "ft": "Digital",
+    "region": "East Of England"
   },
   {
     "media_owner": "Bauer Media Outdoor",
@@ -942,12 +942,6 @@
     "region": "South and South-East"
   },
   {
-    "media_owner": "Bauer Media Outdoor",
-    "environment": "Shopping centres (interior)",
-    "ft": "Digital",
-    "region": "East Of England"
-  },
-  {
     "media_owner": "Elonex Outdoor Media",
     "environment": "Motorway service stations",
     "ft": "Digital",
@@ -958,6 +952,12 @@
     "environment": "Roadside (Inventory with a vehicular audience)",
     "ft": "Classic",
     "region": "North East"
+  },
+  {
+    "media_owner": "Elonex Outdoor Media",
+    "environment": "Roadside (Inventory with a vehicular audience)",
+    "ft": "Digital",
+    "region": "East Of England"
   },
   {
     "media_owner": "Elonex Outdoor Media",
@@ -1120,12 +1120,6 @@
     "environment": "Roadside (Inventory with a vehicular audience)",
     "ft": "Classic",
     "region": "Central Scotland"
-  },
-  {
-    "media_owner": "Gb Outdoor Ltd",
-    "environment": "Roadside (Inventory with a vehicular audience)",
-    "ft": "Digital",
-    "region": "London"
   },
   {
     "media_owner": "Bay Media",
@@ -1165,6 +1159,12 @@
   },
   {
     "media_owner": "JCDecaux",
+    "environment": "Supermarket (exterior)",
+    "ft": "Digital",
+    "region": "London"
+  },
+  {
+    "media_owner": "JCDecaux",
     "environment": "Shopping centres (interior)",
     "ft": "Digital",
     "region": "North East"
@@ -1174,12 +1174,6 @@
     "environment": "Rail Station",
     "ft": "Digital",
     "region": "East Of England"
-  },
-  {
-    "media_owner": "JCDecaux",
-    "environment": "Supermarket (exterior)",
-    "ft": "Digital",
-    "region": "London"
   },
   {
     "media_owner": "Ocean Outdoor",
@@ -1290,14 +1284,14 @@
     "region": "West"
   },
   {
-    "media_owner": "Bauer Media Outdoor",
-    "environment": "Roadside (Inventory with a vehicular audience)",
+    "media_owner": "JCDecaux",
+    "environment": "Supermarket (exterior)",
     "ft": "Digital",
     "region": "Border"
   },
   {
-    "media_owner": "JCDecaux",
-    "environment": "Supermarket (exterior)",
+    "media_owner": "Bauer Media Outdoor",
+    "environment": "Roadside (Inventory with a vehicular audience)",
     "ft": "Digital",
     "region": "Border"
   },
@@ -1344,12 +1338,6 @@
     "region": "Wales"
   },
   {
-    "media_owner": "Gb Outdoor Ltd",
-    "environment": "Roadside (Inventory with a vehicular audience)",
-    "ft": "Digital",
-    "region": "Midlands"
-  },
-  {
     "media_owner": "Bauer Media Outdoor",
     "environment": "Roadside (Inventory with a vehicular audience)",
     "ft": "Digital",
@@ -1369,13 +1357,13 @@
   },
   {
     "media_owner": "Bauer Media Outdoor",
-    "environment": "Roadside (Inventory with a vehicular audience)",
+    "environment": "Supermarket (exterior)",
     "ft": "Digital",
     "region": "South West"
   },
   {
     "media_owner": "Bauer Media Outdoor",
-    "environment": "Supermarket (exterior)",
+    "environment": "Roadside (Inventory with a vehicular audience)",
     "ft": "Digital",
     "region": "South West"
   },
@@ -1416,13 +1404,13 @@
     "region": "West"
   },
   {
-    "media_owner": "Route Media",
-    "environment": "Rail Station",
-    "ft": "Classic",
-    "region": "Midlands"
+    "media_owner": "BackLite UK",
+    "environment": "Roadside (Inventory with a vehicular audience)",
+    "ft": "Digital",
+    "region": "London"
   },
   {
-    "media_owner": "BackLite UK",
+    "media_owner": "Gb Outdoor Ltd",
     "environment": "Roadside (Inventory with a vehicular audience)",
     "ft": "Digital",
     "region": "London"
@@ -1524,12 +1512,6 @@
     "region": "Wales"
   },
   {
-    "media_owner": "Route Media",
-    "environment": "Rail Station",
-    "ft": "Classic",
-    "region": "North West"
-  },
-  {
     "media_owner": "Global",
     "environment": "Rail Station",
     "ft": "Classic",
@@ -1566,14 +1548,14 @@
     "region": "London"
   },
   {
-    "media_owner": "JCDecaux",
-    "environment": "Rail Station",
+    "media_owner": "Build",
+    "environment": "Roadside (Inventory with a vehicular audience)",
     "ft": "Classic",
     "region": "Central Scotland"
   },
   {
-    "media_owner": "Build",
-    "environment": "Roadside (Inventory with a vehicular audience)",
+    "media_owner": "JCDecaux",
+    "environment": "Rail Station",
     "ft": "Classic",
     "region": "Central Scotland"
   },
@@ -1626,22 +1608,10 @@
     "region": "East Of England"
   },
   {
-    "media_owner": "Route Media",
-    "environment": "Rail Station",
-    "ft": "Classic",
-    "region": "South and South-East"
-  },
-  {
     "media_owner": "Build",
     "environment": "Roadside (Inventory with a vehicular audience)",
     "ft": "Classic",
     "region": "Yorkshire"
-  },
-  {
-    "media_owner": "Route Media",
-    "environment": "Roadside (Inventory with a vehicular audience)",
-    "ft": "Classic",
-    "region": "Wales"
   },
   {
     "media_owner": "JCDecaux",
@@ -1746,6 +1716,12 @@
     "region": "Midlands"
   },
   {
+    "media_owner": "BackLite UK",
+    "environment": "Shopping centres (interior)",
+    "ft": "Digital",
+    "region": "London"
+  },
+  {
     "media_owner": "Limited Space",
     "environment": "Shopping centres (interior)",
     "ft": "Classic",
@@ -1761,13 +1737,13 @@
     "media_owner": "Smart Outdoor",
     "environment": "Roadside (Inventory with a vehicular audience)",
     "ft": "Digital",
-    "region": "North West"
+    "region": "Yorkshire"
   },
   {
-    "media_owner": "BackLite UK",
-    "environment": "Shopping centres (interior)",
+    "media_owner": "Smart Outdoor",
+    "environment": "Roadside (Inventory with a vehicular audience)",
     "ft": "Digital",
-    "region": "London"
+    "region": "North West"
   },
   {
     "media_owner": "Ocean Outdoor",
@@ -1780,18 +1756,6 @@
     "environment": "Shopping centres (interior)",
     "ft": "Classic",
     "region": "East Of England"
-  },
-  {
-    "media_owner": "Ocean Outdoor",
-    "environment": "Shopping centre (exterior)",
-    "ft": "Digital",
-    "region": "North West"
-  },
-  {
-    "media_owner": "Ocean Outdoor",
-    "environment": "Roadside (Inventory with a vehicular audience)",
-    "ft": "Digital",
-    "region": "North West"
   },
   {
     "media_owner": "Limited Space",
@@ -1911,6 +1875,12 @@
     "media_owner": "Ocean Outdoor",
     "environment": "Shopping centre (exterior)",
     "ft": "Digital",
+    "region": "North West"
+  },
+  {
+    "media_owner": "Ocean Outdoor",
+    "environment": "Shopping centre (exterior)",
+    "ft": "Digital",
     "region": "Midlands"
   },
   {
@@ -1978,12 +1948,6 @@
     "environment": "Roadside (Inventory with a vehicular audience)",
     "ft": "Classic",
     "region": "North Scotland"
-  },
-  {
-    "media_owner": "Bauer Media Outdoor",
-    "environment": "Supermarket (exterior)",
-    "ft": "Classic",
-    "region": "Midlands"
   },
   {
     "media_owner": "i-Media Advertising",
@@ -2010,12 +1974,6 @@
     "region": "West"
   },
   {
-    "media_owner": "Bauer Media Outdoor",
-    "environment": "Supermarket (exterior)",
-    "ft": "Classic",
-    "region": "West"
-  },
-  {
     "media_owner": "Fernbank",
     "environment": "Roadside (Inventory with a vehicular audience)",
     "ft": "Classic",
@@ -2034,18 +1992,6 @@
     "region": "North West"
   },
   {
-    "media_owner": "Bauer Media Outdoor",
-    "environment": "Supermarket (exterior)",
-    "ft": "Classic",
-    "region": "North West"
-  },
-  {
-    "media_owner": "Bauer Media Outdoor",
-    "environment": "Supermarket (exterior)",
-    "ft": "Classic",
-    "region": "Yorkshire"
-  },
-  {
     "media_owner": "Gb Outdoor Ltd",
     "environment": "Roadside (Inventory with a vehicular audience)",
     "ft": "Classic",
@@ -2058,22 +2004,10 @@
     "region": "Yorkshire"
   },
   {
-    "media_owner": "Bauer Media Outdoor",
-    "environment": "Supermarket (exterior)",
-    "ft": "Classic",
-    "region": "South and South-East"
-  },
-  {
     "media_owner": "Gb Outdoor Ltd",
     "environment": "Roadside (Inventory with a vehicular audience)",
     "ft": "Classic",
     "region": "South and South-East"
-  },
-  {
-    "media_owner": "Bauer Media Outdoor",
-    "environment": "Supermarket (exterior)",
-    "ft": "Classic",
-    "region": "London"
   },
   {
     "media_owner": "i-Media Advertising",
@@ -2124,18 +2058,6 @@
     "region": "Wales"
   },
   {
-    "media_owner": "Bauer Media Outdoor",
-    "environment": "Supermarket (exterior)",
-    "ft": "Classic",
-    "region": "Wales"
-  },
-  {
-    "media_owner": "Bauer Media Outdoor",
-    "environment": "Supermarket (exterior)",
-    "ft": "Classic",
-    "region": "East Of England"
-  },
-  {
     "media_owner": "i-Media Advertising",
     "environment": "Motorway service stations",
     "ft": "Classic",
@@ -2152,12 +2074,6 @@
     "environment": "Roadside (Inventory with a vehicular audience)",
     "ft": "Classic",
     "region": "North Scotland"
-  },
-  {
-    "media_owner": "Bauer Media Outdoor",
-    "environment": "Supermarket (exterior)",
-    "ft": "Classic",
-    "region": "North East"
   },
   {
     "media_owner": "i-Media Advertising",
@@ -2192,12 +2108,6 @@
   {
     "media_owner": "Boomerang Media",
     "environment": "Shopping centres (interior)",
-    "ft": "Classic",
-    "region": "Central Scotland"
-  },
-  {
-    "media_owner": "Bauer Media Outdoor",
-    "environment": "Supermarket (exterior)",
     "ft": "Classic",
     "region": "Central Scotland"
   },
@@ -2254,12 +2164,6 @@
     "environment": "Shopping centre (exterior)",
     "ft": "Classic",
     "region": "North West"
-  },
-  {
-    "media_owner": "Bauer Media Outdoor",
-    "environment": "Supermarket (exterior)",
-    "ft": "Classic",
-    "region": "South West"
   },
   {
     "media_owner": "Pixology Outdoor",
@@ -2466,6 +2370,12 @@
     "region": "South and South-East"
   },
   {
+    "media_owner": "Route Media",
+    "environment": "Roadside (Inventory with a vehicular audience)",
+    "ft": "Classic",
+    "region": "Wales"
+  },
+  {
     "media_owner": "Build",
     "environment": "Roadside (Inventory with a vehicular audience)",
     "ft": "Classic",
@@ -2481,13 +2391,13 @@
     "media_owner": "Smart Outdoor",
     "environment": "Roadside (Inventory with a vehicular audience)",
     "ft": "Digital",
-    "region": "Yorkshire"
+    "region": "Central Scotland"
   },
   {
     "media_owner": "Smart Outdoor",
     "environment": "Roadside (Inventory with a vehicular audience)",
     "ft": "Digital",
-    "region": "Central Scotland"
+    "region": "South and South-East"
   },
   {
     "media_owner": "Global Street Art",
@@ -2544,12 +2454,6 @@
     "region": "North West"
   },
   {
-    "media_owner": "Crystal Clear Media",
-    "environment": "Roadside (Inventory with a vehicular audience)",
-    "ft": "Digital",
-    "region": "London"
-  },
-  {
     "media_owner": "Ocean Outdoor",
     "environment": "Shopping centre (exterior)",
     "ft": "Digital",
@@ -2586,9 +2490,21 @@
     "region": "Yorkshire"
   },
   {
+    "media_owner": "Mural Republic",
+    "environment": "Roadside (Inventory with a vehicular audience)",
+    "ft": "Classic",
+    "region": "North West"
+  },
+  {
     "media_owner": "Global Street Art",
     "environment": "Roadside (Inventory with a vehicular audience)",
     "ft": "Classic",
+    "region": "North West"
+  },
+  {
+    "media_owner": "Ocean Outdoor",
+    "environment": "Roadside (Inventory with a vehicular audience)",
+    "ft": "Digital",
     "region": "North West"
   },
   {
@@ -2655,12 +2571,6 @@
     "media_owner": "Alight Media",
     "environment": "Roadside (Inventory with a vehicular audience)",
     "ft": "Digital",
-    "region": "Border"
-  },
-  {
-    "media_owner": "JCDecaux",
-    "environment": "Roadside (Inventory with a vehicular audience)",
-    "ft": "Classic",
     "region": "Border"
   },
   {
@@ -2766,18 +2676,6 @@
     "region": "Central Scotland"
   },
   {
-    "media_owner": "Adframe",
-    "environment": "Roadside (Inventory with a vehicular audience)",
-    "ft": "Classic",
-    "region": "West"
-  },
-  {
-    "media_owner": "Crystal Clear Media",
-    "environment": "Roadside (Inventory with a vehicular audience)",
-    "ft": "Digital",
-    "region": "North West"
-  },
-  {
     "media_owner": "Open Media",
     "environment": "Roadside (Inventory with a vehicular audience)",
     "ft": "Digital",
@@ -2808,31 +2706,13 @@
     "region": "East Of England"
   },
   {
-    "media_owner": "Elonex Outdoor Media",
-    "environment": "Roadside (Inventory with a vehicular audience)",
-    "ft": "Digital",
-    "region": "East Of England"
-  },
-  {
     "media_owner": "Smart Outdoor",
     "environment": "Roadside (Inventory with a vehicular audience)",
     "ft": "Digital",
     "region": "Wales"
   },
   {
-    "media_owner": "Crystal Clear Media",
-    "environment": "Shopping centre (exterior)",
-    "ft": "Digital",
-    "region": "South and South-East"
-  },
-  {
     "media_owner": "Ocean Outdoor",
-    "environment": "Roadside (Inventory with a vehicular audience)",
-    "ft": "Digital",
-    "region": "South and South-East"
-  },
-  {
-    "media_owner": "Smart Outdoor",
     "environment": "Roadside (Inventory with a vehicular audience)",
     "ft": "Digital",
     "region": "South and South-East"
@@ -2902,12 +2782,6 @@
     "environment": "Roadside (Inventory with a vehicular audience)",
     "ft": "Digital",
     "region": "North East"
-  },
-  {
-    "media_owner": "Adframe",
-    "environment": "Roadside (Inventory with a vehicular audience)",
-    "ft": "Classic",
-    "region": "Wales"
   },
   {
     "media_owner": "City Outdoor Media",
@@ -3012,12 +2886,6 @@
     "region": "North West"
   },
   {
-    "media_owner": "Crystal Clear Media",
-    "environment": "Roadside (Inventory with a vehicular audience)",
-    "ft": "Digital",
-    "region": "South and South-East"
-  },
-  {
     "media_owner": "Open Media",
     "environment": "Shopping centre (exterior)",
     "ft": "Digital",
@@ -3028,12 +2896,6 @@
     "environment": "Roadside (Inventory with a vehicular audience)",
     "ft": "Digital",
     "region": "London"
-  },
-  {
-    "media_owner": "Mural Republic",
-    "environment": "Roadside (Inventory with a vehicular audience)",
-    "ft": "Classic",
-    "region": "North West"
   },
   {
     "media_owner": "Global Street Art",
@@ -3052,6 +2914,12 @@
     "environment": "Roadside (Inventory with a vehicular audience)",
     "ft": "Digital",
     "region": "Wales"
+  },
+  {
+    "media_owner": "Gb Outdoor Ltd",
+    "environment": "Roadside (Inventory with a vehicular audience)",
+    "ft": "Digital",
+    "region": "West"
   },
   {
     "media_owner": "Open Media",
@@ -3138,6 +3006,12 @@
     "region": "Midlands"
   },
   {
+    "media_owner": "Mural Republic",
+    "environment": "Roadside (Inventory with a vehicular audience)",
+    "ft": "Classic",
+    "region": "Central Scotland"
+  },
+  {
     "media_owner": "EOM DOOH LTD",
     "environment": "Roadside (Inventory with a vehicular audience)",
     "ft": "Digital",
@@ -3184,12 +3058,6 @@
     "environment": "Shopping centre (exterior)",
     "ft": "Digital",
     "region": "Wales"
-  },
-  {
-    "media_owner": "Mural Republic",
-    "environment": "Roadside (Inventory with a vehicular audience)",
-    "ft": "Classic",
-    "region": "Central Scotland"
   },
   {
     "media_owner": "Ocean Outdoor",

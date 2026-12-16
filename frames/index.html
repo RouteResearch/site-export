@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Frame Explorer — Route 60</title>
+<title>Frame Explorer — Route 61</title>
 <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -29,6 +29,7 @@ h1{font-size:22px;font-weight:500;margin-bottom:4px}
 .filters-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
 .filter-group label{display:block;font-size:11px;color:var(--text2);margin-bottom:4px;font-weight:500;text-transform:uppercase;letter-spacing:.04em}
 .filter-group select{width:100%;font-size:13px;padding:6px 8px;border-radius:var(--r);border:0.5px solid var(--border2);background:var(--bg2);color:var(--text);cursor:pointer}
+.filter-group .filter-search{width:100%;box-sizing:border-box;margin-top:4px;font-size:12px;padding:4px 8px;border-radius:var(--r);border:0.5px solid var(--border2);background:var(--bg);color:var(--text)}
 
 /* KPIs */
 .kpi-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:2rem}
@@ -76,7 +77,7 @@ footer{border-top:0.5px solid var(--border);padding:1.5rem;font-size:12px;color:
 </head>
 <body>
 <nav>
-  <a class="nav-brand" href="../index.html"><img class="nav-logo" src="../assets/route_pink_logo.png" alt="Route">Route 60</a>
+  <a class="nav-brand" href="../index.html"><img class="nav-logo" src="../assets/route_pink_logo.png" alt="Route">Route 61</a>
   <a class="nav-link" href="../index.html">Overview</a>
   <a class="nav-link" href="../environment/index.html">Environment</a>
   <a class="nav-link" href="../region/index.html">Region</a>
@@ -89,7 +90,7 @@ footer{border-top:0.5px solid var(--border);padding:1.5rem;font-size:12px;color:
 </nav>
 <main>
   <h1>Frame Explorer</h1>
-  <p class="subtitle">All Route 60 frames with location. Data: week in March 2026 · GB adults 15+</p>
+  <p class="subtitle">All Route 61 frames with location. Data: week in March 2026 · GB adults 15+</p>
 
   <div class="data-links">
     <a class="data-link" href="../data/frames.csv">frames.csv</a>
@@ -107,7 +108,7 @@ footer{border-top:0.5px solid var(--border);padding:1.5rem;font-size:12px;color:
         <div class="filter-group"><label>Environment</label><select id="f-env"></select></div>
         <div class="filter-group"><label>POI</label><select id="f-poi"></select></div>
         <div class="filter-group"><label>Media owner</label><select id="f-owner"></select></div>
-        <div class="filter-group"><label>Postal district</label><select id="f-pd"></select></div>
+        <div class="filter-group"><label for="f-pd">Postal district</label><select id="f-pd"></select><input type="search" id="f-pd-search" class="filter-search" placeholder="Type to filter, e.g. LS2" aria-label="Filter the postal district list" autocomplete="off" spellcheck="false"></div>
       </div>
     </div>
 
@@ -166,7 +167,7 @@ footer{border-top:0.5px solid var(--border);padding:1.5rem;font-size:12px;color:
     </div>
   </div>
 </main>
-<footer>Route 60 (Q3 2026) · Route Research · <a href="https://www.route.org.uk/methodology.php" style="color:inherit">Methodology</a></footer>
+<footer>Route 61 (Q4 2026) · Route Research · <a href="https://www.route.org.uk/methodology.php" style="color:inherit">Methodology</a></footer>
 
 <script>
 const PAGE_SIZE = 10;
@@ -178,17 +179,39 @@ const FILTERS = [
   { id: 'f-env',   col: 'EnvironmentDescription',  nullLabel: null },
   { id: 'f-poi',   col: 'POI',                     nullLabel: 'No POI' },
   { id: 'f-owner', col: 'MediaOwnerName',           nullLabel: null, alpha: true },
-  { id: 'f-pd',    col: 'Postal_District',          nullLabel: null },
+  // natural: B1, B2, B10, then BD1 (not by frame count); search: a box that narrows the list by prefix
+  { id: 'f-pd',    col: 'Postal_District',          nullLabel: null, natural: true, searchId: 'f-pd-search' },
 ];
 
 let ALL = [], filtered = [], page = 0;
+
+function sortedValues(f, counts) {
+  const keys = Object.keys(counts);
+  if (f.natural) return keys.sort((a, b) => a.localeCompare(b, 'en', { numeric: true }));
+  if (f.alpha)   return keys.sort((a, b) => a.localeCompare(b));
+  return keys.sort((a, b) => counts[b] - counts[a]);
+}
+
+// Fill a dropdown from value counts. With a search box, only values starting with
+// what's typed are listed (the current selection is always kept so it stays shown).
+function populateSelect(f, counts, currentVal) {
+  const sel = document.getElementById(f.id);
+  const q = f.searchId ? document.getElementById(f.searchId).value.trim().toUpperCase() : '';
+  sel.innerHTML = '';
+  sel.add(new Option('All', '__ALL__'));
+  sortedValues(f, counts).forEach(v => {
+    if (q && v !== currentVal && !v.toUpperCase().startsWith(q)) return;
+    sel.add(new Option(v === '' ? (f.nullLabel || '—') : v, v));
+  });
+  sel.value = currentVal !== null && counts.hasOwnProperty(currentVal) ? currentVal : '__ALL__';
+}
 let mapPoints = [], mapListenersBound = false;
 
 async function init() {
   // frames.json, not frames.csv: route.org.uk compresses .json but not .csv
   // (~2 MB over the wire instead of ~39 MB). frames.csv stays as the download link.
   // ?v= + no-cache stops browsers keeping last release's copy.
-  const resp = await fetch('../data/frames.json?v=60', { cache: 'no-cache' });
+  const resp = await fetch('../data/frames.json?v=61', { cache: 'no-cache' });
   if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
   const data = await resp.json();
 
@@ -208,16 +231,7 @@ async function init() {
   FILTERS.forEach(f => {
     const counts = {};
     ALL.forEach(r => { const v = r[f.col] ?? ''; counts[v] = (counts[v] || 0) + 1; });
-    const vals = f.alpha
-      ? Object.keys(counts).sort((a, b) => a.localeCompare(b))
-      : Object.keys(counts).sort((a, b) => counts[b] - counts[a]);
-    const sel = document.getElementById(f.id);
-    const allOpt = new Option('All', '__ALL__');
-    sel.add(allOpt);
-    vals.forEach(v => {
-      const label = v === '' ? (f.nullLabel || '—') : v;
-      sel.add(new Option(label, v));
-    });
+    populateSelect(f, counts, null);
   });
 
   // Default: first real media owner in the alphabetically sorted list (skip 'All' and blank)
@@ -226,6 +240,23 @@ async function init() {
   if (firstOwnerIdx > -1) ownerSel.selectedIndex = firstOwnerIdx;
 
   FILTERS.forEach(f => document.getElementById(f.id).addEventListener('change', applyFilters));
+  // Search boxes only narrow their own list (from the counts the last applyFilters() left),
+  // so typing doesn't re-filter all frames on every key. Enter picks the first match.
+  FILTERS.filter(f => f.searchId).forEach(f => {
+    const box = document.getElementById(f.searchId);
+    const sel = document.getElementById(f.id);
+    box.addEventListener('input', () => {
+      const cur = sel.value === '__ALL__' ? null : sel.value;
+      populateSelect(f, f.lastCounts || {}, cur);
+    });
+    box.addEventListener('keydown', e => {
+      if (e.key !== 'Enter') return;
+      e.preventDefault();
+      const q = box.value.trim().toUpperCase();
+      const first = Array.from(sel.options).find(o => o.value !== '__ALL__' && o.value.toUpperCase().startsWith(q));
+      if (q && first) { sel.value = first.value; applyFilters(); }
+    });
+  });
   document.getElementById('btn-prev').addEventListener('click', () => { page--; renderTable(); });
   document.getElementById('btn-next').addEventListener('click', () => { page++; renderTable(); });
   window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', renderMap);
@@ -245,7 +276,6 @@ function applyFilters() {
 
   // Rebuild each dropdown using only values that exist given all OTHER active filters
   FILTERS.forEach(f => {
-    const sel = document.getElementById(f.id);
     const currentVal = state[f.col];
 
     const subset = ALL.filter(r =>
@@ -254,22 +284,9 @@ function applyFilters() {
 
     const counts = {};
     subset.forEach(r => { const v = r[f.col] ?? ''; counts[v] = (counts[v] || 0) + 1; });
-    const vals = f.alpha
-      ? Object.keys(counts).sort((a, b) => a.localeCompare(b))
-      : Object.keys(counts).sort((a, b) => counts[b] - counts[a]);
-
-    sel.innerHTML = '';
-    sel.add(new Option('All', '__ALL__'));
-    vals.forEach(v => {
-      const label = v === '' ? (f.nullLabel || '—') : v;
-      sel.add(new Option(label, v));
-    });
-
-    if (currentVal !== null && counts.hasOwnProperty(currentVal)) {
-      sel.value = currentVal;
-    } else if (currentVal !== null) {
-      state[f.col] = null;
-    }
+    f.lastCounts = counts;
+    populateSelect(f, counts, currentVal);
+    if (currentVal !== null && !counts.hasOwnProperty(currentVal)) state[f.col] = null;
   });
 
   filtered = ALL.filter(r =>

@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Route Q3 2026 (R60) — Fixed Inventory Map</title>
-<meta name="description" content="Interactive map of all fixed Route out of home frame inventory in Great Britain, Route 60 (Q3 2026), filterable by region, media owner and environment.">
+<title>Route Q4 2026 (R61) — Fixed Inventory Map</title>
+<meta name="description" content="Interactive map of all fixed Route out of home frame inventory in Great Britain, Route 61 (Q4 2026), filterable by region, media owner and environment.">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Dataset",
-  "name": "Route Q3 2026 (R60) — Fixed Inventory Map",
-  "description": "Locations of all fixed (non-transit) GB out of home frames measured by Route, Route 60 (Q3 2026).",
+  "name": "Route Q4 2026 (R61) — Fixed Inventory Map",
+  "description": "Locations of all fixed (non-transit) GB out of home frames measured by Route, Route 61 (Q4 2026).",
   "creator": {"@type": "Organization", "name": "Route Research", "url": "https://www.route.org.uk"},
   "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "../data/fixed-frames.json"}]
 }
@@ -75,9 +75,9 @@ td{padding:3px 8px;border-bottom:1px solid #eee;white-space:nowrap;line-height:1
 
   <div class="head">
     <div>
-      <h1>Route <span class="js-quarter">Q3 2026</span> (<span class="js-rel">R60</span>)<br>Fixed Inventory Map</h1>
+      <h1>Route <span class="js-quarter">Q4 2026</span> (<span class="js-rel">R61</span>)<br>Fixed Inventory Map</h1>
       <p>This interactive dashboard shows the exact locations of all fixed Route out of home frame inventory in Great Britain, allowing users to explore ad placements with ease. Users can filter the displayed Route inventory by region, media owner and environment.</p>
-      <p>Note: The dashboard includes inventory from Route <span class="js-rel">R60</span> (<span class="js-quarter">Q3 2026</span>).</p>
+      <p>Note: The dashboard includes inventory from Route <span class="js-rel">R61</span> (<span class="js-quarter">Q4 2026</span>).</p>
     </div>
     <div class="side-top">
       <img src="../assets/route_pink_logo.png" alt="Route">
@@ -136,11 +136,11 @@ const BASEMAP = 'https://tiles.openfreemap.org/styles/liberty';
 const GB_BOUNDS = [[-8.6, 49.8], [2.0, 59.0]];
 const PAGE_SIZE = 10;
 // Per-release cache-buster for the data file.
-const DATA_URL = '../data/fixed-frames.json?v=60';
+const DATA_URL = '../data/fixed-frames.json?v=61';
 
 let ALL = [], filtered = [], page = 0, geojson = null;
 // Release tag for the download file name; refreshed from the data file like the labels.
-let releaseTag = 'R60';
+let releaseTag = 'R61';
 // Empty = all environments shown; otherwise only the selected ones.
 const selectedEnvs = new Set();
 

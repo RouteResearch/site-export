@@ -2,19 +2,19 @@
   {
     "media_owner": "Route Media",
     "environment": "Roadside (Inventory with a vehicular audience)",
-    "classic_frames": 37,
-    "digital_frames": 25
+    "classic_frames": 36,
+    "digital_frames": 33
   },
   {
     "media_owner": "Global",
     "environment": "Tube carriage interior",
-    "classic_frames": 96127,
+    "classic_frames": 110499,
     "digital_frames": 0
   },
   {
     "media_owner": "KBH",
     "environment": "Train carriage interior",
-    "classic_frames": 58414,
+    "classic_frames": 59206,
     "digital_frames": 0
   },
   {
@@ -26,8 +26,8 @@
   {
     "media_owner": "Global",
     "environment": "UndergroundStation-London",
-    "classic_frames": 28049,
-    "digital_frames": 2307
+    "classic_frames": 28022,
+    "digital_frames": 2311
   },
   {
     "media_owner": "Global",
@@ -44,31 +44,31 @@
   {
     "media_owner": "JCDecaux",
     "environment": "Rail Station",
-    "classic_frames": 7212,
-    "digital_frames": 1314
+    "classic_frames": 7187,
+    "digital_frames": 1356
   },
   {
     "media_owner": "Global",
     "environment": "Rail Station",
-    "classic_frames": 1709,
-    "digital_frames": 77
+    "classic_frames": 1707,
+    "digital_frames": 82
   },
   {
     "media_owner": "Global",
     "environment": "Bus (Bus exterior)",
-    "classic_frames": 70586,
+    "classic_frames": 70607,
     "digital_frames": 0
   },
   {
     "media_owner": "Coop",
     "environment": "Roadside (Inventory with a vehicular audience)",
     "classic_frames": 0,
-    "digital_frames": 842
+    "digital_frames": 840
   },
   {
     "media_owner": "Bay Media",
     "environment": "Roadside (Inventory with a vehicular audience)",
-    "classic_frames": 11342,
+    "classic_frames": 11408,
     "digital_frames": 0
   },
   {
@@ -81,7 +81,7 @@
     "media_owner": "Hi! Street Digital",
     "environment": "Roadside (Inventory with a vehicular audience)",
     "classic_frames": 0,
-    "digital_frames": 486
+    "digital_frames": 480
   },
   {
     "media_owner": "Dunnhumby (Tesco)",
@@ -92,44 +92,38 @@
   {
     "media_owner": "Boomerang Media",
     "environment": "Shopping centres (interior)",
-    "classic_frames": 6,
-    "digital_frames": 107
+    "classic_frames": 8,
+    "digital_frames": 90
   },
   {
     "media_owner": "Ocean Outdoor",
     "environment": "Shopping centre (exterior)",
     "classic_frames": 0,
-    "digital_frames": 79
+    "digital_frames": 61
   },
   {
     "media_owner": "Bauer Media Outdoor",
     "environment": "Shopping centres (interior)",
     "classic_frames": 0,
-    "digital_frames": 458
+    "digital_frames": 518
   },
   {
     "media_owner": "Bauer Media Outdoor",
     "environment": "Roadside (Inventory with a vehicular audience)",
-    "classic_frames": 21546,
-    "digital_frames": 4791
-  },
-  {
-    "media_owner": "Route Media",
-    "environment": "Rail Station",
-    "classic_frames": 319,
-    "digital_frames": 9
+    "classic_frames": 21390,
+    "digital_frames": 4992
   },
   {
     "media_owner": "JCDecaux",
     "environment": "Shopping centres (interior)",
     "classic_frames": 0,
-    "digital_frames": 681
+    "digital_frames": 708
   },
   {
     "media_owner": "Global",
     "environment": "Roadside (Inventory with a vehicular audience)",
-    "classic_frames": 15434,
-    "digital_frames": 2706
+    "classic_frames": 14963,
+    "digital_frames": 2894
   },
   {
     "media_owner": "KBH",
@@ -141,13 +135,13 @@
     "media_owner": "Limited Space",
     "environment": "Shopping centres (interior)",
     "classic_frames": 439,
-    "digital_frames": 100
+    "digital_frames": 101
   },
   {
     "media_owner": "Elonex Outdoor Media",
     "environment": "Roadside (Inventory with a vehicular audience)",
     "classic_frames": 0,
-    "digital_frames": 81
+    "digital_frames": 92
   },
   {
     "media_owner": "Elonex Outdoor Media",
@@ -158,32 +152,26 @@
   {
     "media_owner": "Bauer Media Outdoor",
     "environment": "Rail Station",
-    "classic_frames": 124,
-    "digital_frames": 28
+    "classic_frames": 123,
+    "digital_frames": 29
   },
   {
     "media_owner": "Elonex Outdoor Media",
     "environment": "Shopping centres (interior)",
     "classic_frames": 0,
-    "digital_frames": 31
+    "digital_frames": 32
   },
   {
     "media_owner": "i-Media Advertising",
     "environment": "Motorway service stations",
     "classic_frames": 722,
-    "digital_frames": 633
-  },
-  {
-    "media_owner": "Gb Outdoor Ltd",
-    "environment": "Roadside (Inventory with a vehicular audience)",
-    "classic_frames": 1443,
-    "digital_frames": 42
+    "digital_frames": 627
   },
   {
     "media_owner": "JCDecaux",
     "environment": "Supermarket (exterior)",
     "classic_frames": 0,
-    "digital_frames": 535
+    "digital_frames": 546
   },
   {
     "media_owner": "Ocean Outdoor",
@@ -194,14 +182,14 @@
   {
     "media_owner": "Bauer Media Outdoor",
     "environment": "Supermarket (exterior)",
-    "classic_frames": 454,
-    "digital_frames": 586
+    "classic_frames": 0,
+    "digital_frames": 714
   },
   {
     "media_owner": "JCDecaux",
     "environment": "Roadside (Inventory with a vehicular audience)",
-    "classic_frames": 16254,
-    "digital_frames": 2414
+    "classic_frames": 16093,
+    "digital_frames": 2499
   },
   {
     "media_owner": "Pixology Outdoor",
@@ -213,7 +201,13 @@
     "media_owner": "BackLite UK",
     "environment": "Roadside (Inventory with a vehicular audience)",
     "classic_frames": 0,
-    "digital_frames": 79
+    "digital_frames": 88
+  },
+  {
+    "media_owner": "Gb Outdoor Ltd",
+    "environment": "Roadside (Inventory with a vehicular audience)",
+    "classic_frames": 1502,
+    "digital_frames": 38
   },
   {
     "media_owner": "Jolt",
@@ -230,13 +224,13 @@
   {
     "media_owner": "Build",
     "environment": "Roadside (Inventory with a vehicular audience)",
-    "classic_frames": 558,
+    "classic_frames": 571,
     "digital_frames": 1
   },
   {
     "media_owner": "Fernbank",
     "environment": "Roadside (Inventory with a vehicular audience)",
-    "classic_frames": 937,
+    "classic_frames": 943,
     "digital_frames": 0
   },
   {
@@ -249,13 +243,13 @@
     "media_owner": "i-Media Advertising",
     "environment": "Roadside (Inventory with a vehicular audience)",
     "classic_frames": 0,
-    "digital_frames": 220
+    "digital_frames": 221
   },
   {
     "media_owner": "Alight Media",
     "environment": "Roadside (Inventory with a vehicular audience)",
     "classic_frames": 678,
-    "digital_frames": 842
+    "digital_frames": 840
   },
   {
     "media_owner": "Alight Media",
@@ -264,33 +258,33 @@
     "digital_frames": 22
   },
   {
-    "media_owner": "Smart Outdoor",
-    "environment": "Roadside (Inventory with a vehicular audience)",
-    "classic_frames": 0,
-    "digital_frames": 124
-  },
-  {
     "media_owner": "BackLite UK",
     "environment": "Shopping centres (interior)",
     "classic_frames": 0,
-    "digital_frames": 3
+    "digital_frames": 4
+  },
+  {
+    "media_owner": "Smart Outdoor",
+    "environment": "Roadside (Inventory with a vehicular audience)",
+    "classic_frames": 0,
+    "digital_frames": 136
   },
   {
     "media_owner": "Ocean Outdoor",
     "environment": "Roadside (Inventory with a vehicular audience)",
     "classic_frames": 59,
-    "digital_frames": 287
+    "digital_frames": 272
   },
   {
     "media_owner": "JCDecaux",
     "environment": "Shopping centre (exterior)",
-    "classic_frames": 47,
+    "classic_frames": 46,
     "digital_frames": 0
   },
   {
     "media_owner": "Bauer Media Outdoor",
     "environment": "Shopping centre (exterior)",
-    "classic_frames": 13,
+    "classic_frames": 12,
     "digital_frames": 0
   },
   {
@@ -320,7 +314,7 @@
   {
     "media_owner": "Global Street Art",
     "environment": "Roadside (Inventory with a vehicular audience)",
-    "classic_frames": 167,
+    "classic_frames": 170,
     "digital_frames": 0
   },
   {
@@ -336,15 +330,9 @@
     "digital_frames": 0
   },
   {
-    "media_owner": "Crystal Clear Media",
-    "environment": "Roadside (Inventory with a vehicular audience)",
-    "classic_frames": 0,
-    "digital_frames": 16
-  },
-  {
     "media_owner": "Mural Republic",
     "environment": "Roadside (Inventory with a vehicular audience)",
-    "classic_frames": 92,
+    "classic_frames": 93,
     "digital_frames": 0
   },
   {
@@ -362,14 +350,14 @@
   {
     "media_owner": "Adframe",
     "environment": "Roadside (Inventory with a vehicular audience)",
-    "classic_frames": 314,
+    "classic_frames": 281,
     "digital_frames": 0
   },
   {
     "media_owner": "Open Media",
     "environment": "Roadside (Inventory with a vehicular audience)",
     "classic_frames": 4,
-    "digital_frames": 20
+    "digital_frames": 21
   },
   {
     "media_owner": "City Outdoor Media",
@@ -384,12 +372,6 @@
     "digital_frames": 1
   },
   {
-    "media_owner": "Crystal Clear Media",
-    "environment": "Shopping centre (exterior)",
-    "classic_frames": 0,
-    "digital_frames": 1
-  },
-  {
     "media_owner": "Gb Outdoor Ltd",
     "environment": "Shopping centre (exterior)",
     "classic_frames": 0,
@@ -399,7 +381,7 @@
     "media_owner": "EOM DOOH LTD",
     "environment": "Roadside (Inventory with a vehicular audience)",
     "classic_frames": 0,
-    "digital_frames": 6
+    "digital_frames": 7
   },
   {
     "media_owner": "Mural Republic",

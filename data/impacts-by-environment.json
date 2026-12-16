@@ -1,52 +1,52 @@
 [
   {
     "environment": "Roadside (Inventory with a vehicular audience)",
-    "total_weekly_impacts": 5621707252,
-    "classic_impacts": 3457300771,
-    "digital_impacts": 2164406481,
+    "total_weekly_impacts": 5643144074,
+    "classic_impacts": 3425668979,
+    "digital_impacts": 2217475095,
     "digital_pct": 39
   },
   {
     "environment": "UndergroundStation-London",
-    "total_weekly_impacts": 3238703007,
-    "classic_impacts": 2416757009,
-    "digital_impacts": 821945998,
+    "total_weekly_impacts": 3238108249,
+    "classic_impacts": 2415423875,
+    "digital_impacts": 822684374,
     "digital_pct": 25
   },
   {
     "environment": "Shopping centres (interior)",
-    "total_weekly_impacts": 2044138721,
-    "classic_impacts": 129465994,
-    "digital_impacts": 1914672727,
+    "total_weekly_impacts": 2100932146,
+    "classic_impacts": 129738914,
+    "digital_impacts": 1971193232,
     "digital_pct": 94
   },
   {
     "environment": "Rail Station",
-    "total_weekly_impacts": 1314726985,
-    "classic_impacts": 601497350,
-    "digital_impacts": 713229635,
-    "digital_pct": 54
+    "total_weekly_impacts": 1326205749,
+    "classic_impacts": 590696068,
+    "digital_impacts": 735509681,
+    "digital_pct": 55
   },
   {
     "environment": "Bus (Bus exterior)",
-    "total_weekly_impacts": 1070057459,
-    "classic_impacts": 1070057459,
+    "total_weekly_impacts": 1070488766,
+    "classic_impacts": 1070488766,
+    "digital_impacts": 0,
+    "digital_pct": 0
+  },
+  {
+    "environment": "Tube carriage interior",
+    "total_weekly_impacts": 239337891,
+    "classic_impacts": 239337891,
     "digital_impacts": 0,
     "digital_pct": 0
   },
   {
     "environment": "Supermarket (exterior)",
-    "total_weekly_impacts": 215737565,
-    "classic_impacts": 47265229,
-    "digital_impacts": 168472336,
-    "digital_pct": 78
-  },
-  {
-    "environment": "Tube carriage interior",
-    "total_weekly_impacts": 210425279,
-    "classic_impacts": 210425279,
-    "digital_impacts": 0,
-    "digital_pct": 0
+    "total_weekly_impacts": 187982730,
+    "classic_impacts": 0,
+    "digital_impacts": 187982730,
+    "digital_pct": 100
   },
   {
     "environment": "Taxi (Taxi exteriors)",
@@ -57,22 +57,22 @@
   },
   {
     "environment": "Motorway service stations",
-    "total_weekly_impacts": 82654415,
+    "total_weekly_impacts": 82516133,
     "classic_impacts": 28483928,
-    "digital_impacts": 54170487,
-    "digital_pct": 66
+    "digital_impacts": 54032205,
+    "digital_pct": 65
   },
   {
     "environment": "Shopping centre (exterior)",
-    "total_weekly_impacts": 43508869,
-    "classic_impacts": 4371965,
-    "digital_impacts": 39136904,
+    "total_weekly_impacts": 43224380,
+    "classic_impacts": 4293607,
+    "digital_impacts": 38930773,
     "digital_pct": 90
   },
   {
     "environment": "Train carriage interior",
-    "total_weekly_impacts": 36988496,
-    "classic_impacts": 36988496,
+    "total_weekly_impacts": 37025027,
+    "classic_impacts": 37025027,
     "digital_impacts": 0,
     "digital_pct": 0
   },

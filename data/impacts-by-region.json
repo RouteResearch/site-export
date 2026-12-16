@@ -1,119 +1,119 @@
 [
   {
     "region": "London",
-    "weekly_impacts": 8467223182,
-    "classic_impacts": 5249963778,
-    "digital_impacts": 3217259404,
+    "weekly_impacts": 8552284919,
+    "classic_impacts": 5259887190,
+    "digital_impacts": 3292397729,
     "digital_pct": 38,
     "classic_pct": 62,
-    "reach": 14978468
+    "reach": 14953005
   },
   {
     "region": "North West",
-    "weekly_impacts": 1283371765,
-    "classic_impacts": 652208640,
-    "digital_impacts": 631163125,
-    "digital_pct": 49,
-    "classic_pct": 51,
-    "reach": 6929239
+    "weekly_impacts": 1282380471,
+    "classic_impacts": 641363910,
+    "digital_impacts": 641016561,
+    "digital_pct": 50,
+    "classic_pct": 50,
+    "reach": 6907218
   },
   {
     "region": "Midlands",
-    "weekly_impacts": 1233795766,
-    "classic_impacts": 587198006,
-    "digital_impacts": 646597760,
+    "weekly_impacts": 1199848099,
+    "classic_impacts": 576172693,
+    "digital_impacts": 623675406,
     "digital_pct": 52,
     "classic_pct": 48,
-    "reach": 9359533
+    "reach": 9356777
   },
   {
     "region": "Yorkshire",
-    "weekly_impacts": 759845673,
-    "classic_impacts": 402011646,
-    "digital_impacts": 357834027,
-    "digital_pct": 47,
-    "classic_pct": 53,
-    "reach": 6661792
+    "weekly_impacts": 757622424,
+    "classic_impacts": 390916419,
+    "digital_impacts": 366706005,
+    "digital_pct": 48,
+    "classic_pct": 52,
+    "reach": 6652421
   },
   {
     "region": "Central Scotland",
-    "weekly_impacts": 641029059,
-    "classic_impacts": 321285160,
-    "digital_impacts": 319743899,
-    "digital_pct": 50,
-    "classic_pct": 50,
-    "reach": 3508054
+    "weekly_impacts": 662407536,
+    "classic_impacts": 316392191,
+    "digital_impacts": 346015345,
+    "digital_pct": 52,
+    "classic_pct": 48,
+    "reach": 3509258
   },
   {
     "region": "South and South-East",
-    "weekly_impacts": 539430593,
-    "classic_impacts": 329045023,
-    "digital_impacts": 210385570,
-    "digital_pct": 39,
-    "classic_pct": 61,
-    "reach": 10155397
+    "weekly_impacts": 536714014,
+    "classic_impacts": 315011102,
+    "digital_impacts": 221702912,
+    "digital_pct": 41,
+    "classic_pct": 59,
+    "reach": 10137409
   },
   {
     "region": "North East",
-    "weekly_impacts": 341092122,
-    "classic_impacts": 162687491,
-    "digital_impacts": 178404631,
-    "digital_pct": 52,
-    "classic_pct": 48,
-    "reach": 2624288
-  },
-  {
-    "region": "Wales",
-    "weekly_impacts": 250459774,
-    "classic_impacts": 161421515,
-    "digital_impacts": 89038259,
-    "digital_pct": 36,
-    "classic_pct": 64,
-    "reach": 3078418
+    "weekly_impacts": 350559459,
+    "classic_impacts": 159375990,
+    "digital_impacts": 191183469,
+    "digital_pct": 55,
+    "classic_pct": 45,
+    "reach": 2622009
   },
   {
     "region": "East Of England",
-    "weekly_impacts": 233838055,
-    "classic_impacts": 142523248,
-    "digital_impacts": 91314807,
-    "digital_pct": 39,
-    "classic_pct": 61,
-    "reach": 6417322
+    "weekly_impacts": 244599021,
+    "classic_impacts": 136586003,
+    "digital_impacts": 108013018,
+    "digital_pct": 44,
+    "classic_pct": 56,
+    "reach": 6428990
+  },
+  {
+    "region": "Wales",
+    "weekly_impacts": 243559248,
+    "classic_impacts": 152316829,
+    "digital_impacts": 91242419,
+    "digital_pct": 37,
+    "classic_pct": 63,
+    "reach": 3054440
   },
   {
     "region": "West",
-    "weekly_impacts": 152289384,
-    "classic_impacts": 74588468,
-    "digital_impacts": 77700916,
-    "digital_pct": 51,
-    "classic_pct": 49,
-    "reach": 3103135
+    "weekly_impacts": 153625590,
+    "classic_impacts": 73725273,
+    "digital_impacts": 79900317,
+    "digital_pct": 52,
+    "classic_pct": 48,
+    "reach": 3117303
   },
   {
     "region": "South West",
-    "weekly_impacts": 82373498,
-    "classic_impacts": 54186998,
-    "digital_impacts": 28186500,
-    "digital_pct": 34,
-    "classic_pct": 66,
-    "reach": 2304139
+    "weekly_impacts": 90648958,
+    "classic_impacts": 54329064,
+    "digital_impacts": 36319894,
+    "digital_pct": 40,
+    "classic_pct": 60,
+    "reach": 2320332
   },
   {
     "region": "North Scotland",
-    "weekly_impacts": 74731544,
-    "classic_impacts": 42643732,
-    "digital_impacts": 32087812,
-    "digital_pct": 43,
-    "classic_pct": 57,
-    "reach": 1466231
+    "weekly_impacts": 75773076,
+    "classic_impacts": 42455746,
+    "digital_impacts": 33317330,
+    "digital_pct": 44,
+    "classic_pct": 56,
+    "reach": 1470473
   },
   {
     "region": "Border",
-    "weekly_impacts": 12282826,
-    "classic_impacts": 8333721,
-    "digital_impacts": 3949105,
-    "digital_pct": 32,
-    "classic_pct": 68,
-    "reach": 1143556
+    "weekly_impacts": 12057523,
+    "classic_impacts": 8108592,
+    "digital_impacts": 3948931,
+    "digital_pct": 33,
+    "classic_pct": 67,
+    "reach": 1143787
   }
 ]
