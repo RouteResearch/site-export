@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Environment — Route 60</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org","@type":"Dataset",
+  "name":"Route 60 — OOH Impacts and Reach by Environment",
+  "description":"Weekly OOH impacts and reach broken down by OOH environments including roadside, underground, rail, bus, shopping centre, and more. Classic vs digital split included.",
+  "url":"/environment","creator":{"@type":"Organization","name":"Route Research"},
+  "temporalCoverage":"2026-03","spatialCoverage":"Great Britain",
+  "distribution":[{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"../data/impacts-by-environment.json"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"../data/reach-by-environment.json"}]
+}
+</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#fff;--bg2:#f5f4f0;--bg3:#eeedea;--text:#1a1a18;--text2:#5f5e5a;--text3:#888780;--border:rgba(0,0,0,0.1);--border2:rgba(0,0,0,0.18);--accent:#378ADD;--link:#333092;--logo-filter:none;--r:8px;--rl:12px}
+@media(prefers-color-scheme:dark){:root{--link:#9A9CCD;--logo-filter:none;--bg:#1e1e1c;--bg2:#2a2a27;--bg3:#333330;--text:#f0efeb;--text2:#b4b2a9;--text3:#888780;--border:rgba(255,255,255,0.08);--border2:rgba(255,255,255,0.16)}}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.6}
+nav{background:var(--bg2);border-bottom:0.5px solid var(--border2);padding:0 2rem;display:flex;align-items:center;gap:0;position:sticky;top:0;z-index:10;flex-wrap:wrap}
+.nav-brand{display:flex;align-items:center;gap:16px;font-size:14px;font-weight:500;padding:12px 0;margin-right:36px;color:var(--text);text-decoration:none}
+.nav-logo{height:28px;width:auto;display:block;filter:var(--logo-filter)}
+.nav-link{font-size:13px;color:var(--text2);text-decoration:none;padding:12px 14px;border-bottom:2px solid transparent;transition:color .15s}
+.nav-link:hover{color:var(--text)}
+.nav-link.active{color:var(--link);border-bottom-color:var(--link)}
+main{max-width:900px;margin:0 auto;padding:2rem 1.5rem 4rem}
+h1{font-size:22px;font-weight:500;margin-bottom:4px}
+.subtitle{font-size:13px;color:var(--text2);margin-bottom:2rem}
+.section{margin-bottom:2.5rem}
+.section-title{font-size:12px;font-weight:500;color:var(--text2);text-transform:uppercase;letter-spacing:.05em;margin-bottom:14px}
+.chart-wrap{position:relative;width:100%}
+.legend-row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:10px;font-size:12px;color:var(--text2)}
+.legend-sq{width:10px;height:10px;border-radius:2px;display:inline-block;margin-right:4px;vertical-align:middle}
+table{width:100%;border-collapse:collapse;font-size:13px}
+thead tr{border-bottom:0.5px solid var(--border2)}
+th{text-align:left;padding:8px;font-weight:500;color:var(--text2);font-size:12px}
+th:not(:first-child){text-align:right}
+td{padding:8px;color:var(--text2);border-bottom:0.5px solid var(--border)}
+td:not(:first-child){text-align:right}
+tr.total td{color:var(--text);font-weight:500}
+.note{font-size:11px;color:var(--text3);margin-top:8px}
+.data-links{display:flex;gap:12px;margin-bottom:1.5rem;flex-wrap:wrap}
+.data-link{font-size:12px;color:var(--link);text-decoration:none;font-family:monospace;background:var(--bg2);padding:4px 10px;border-radius:var(--r)}
+.data-link:hover{text-decoration:underline}
+.pagination{display:flex;align-items:center;justify-content:space-between;margin-top:16px;padding-top:12px;border-top:0.5px solid var(--border)}
+.pagination-info{color:var(--text3);font-size:12px}
+.pagination-btns{display:flex;gap:4px}
+.page-btn{background:none;border:0.5px solid var(--border2);color:var(--text2);padding:5px 14px;border-radius:var(--r);cursor:pointer;font-size:12px;font-family:inherit;line-height:1.4;transition:color .15s,border-color .15s,background .15s}
+.page-btn:hover:not(:disabled){color:var(--text);border-color:var(--accent);background:var(--bg2)}
+.page-btn:disabled{opacity:0.3;cursor:default}
+footer{border-top:0.5px solid var(--border);padding:1.5rem;font-size:12px;color:var(--text3);text-align:center}
+</style>
+</head>
+<body>
+<div 
+  style="background:#ec098d;color:#fff;padding:10px 16px;font:600 15px/1.4 sans-serif;text-align:center">This 
+  is Route 60 (Q3 2026), kept for reference. <a href="https://route.org.uk/data/"
+  style="color:#fff;text-decoration:underline">See the latest release</a></div>
+<nav>
+  <a class="nav-brand" href="../index.html"><img class="nav-logo" src="../assets/route_pink_logo.png" alt="Route">Route 60</a>
+  <a class="nav-link" href="../index.html">Overview</a>
+  <a class="nav-link active" href="index.html">Environment</a>
+  <a class="nav-link" href="../region/index.html">Region</a>
+  <a class="nav-link" href="../region-x-environment/index.html">Env × Region</a>
+  <a class="nav-link" href="../conurbation/index.html">Conurbation</a>
+  <a class="nav-link" href="../media-owner/index.html">Media Owner</a>
+  <a class="nav-link" href="../frames/index.html">Frames</a>
+  <a class="nav-link" href="../planning-summary/index.html">Key Stats</a>
+  <a class="nav-link" href="https://www.route.org.uk" style="margin-left:auto">route.org.uk ↗</a>
+</nav>
+<main>
+  <h1>Environment analysis</h1>
+  <p class="subtitle">Route measures 13 OOH environments. Data: week in March 2026 · 10s:0s schedule · GB adults 15+</p>
+
+  <div class="data-links">
+    <a class="data-link" href="../data/impacts-by-environment.json">impacts-by-environment.json</a>
+    <a class="data-link" href="../data/reach-by-environment.json">reach-by-environment.json</a>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Weekly impacts by environment</div>
+    <div class="legend-row">
+      <span><span class="legend-sq" style="background:#EC098D"></span>Classic</span>
+      <span><span class="legend-sq" style="background:#FFDE6C"></span>Digital</span>
+    </div>
+    <div class="chart-wrap" style="height:520px">
+      <canvas id="chartEnv"></canvas>
+    </div>
+    <table style="margin-top:18px">
+      <thead><tr><th>Environment</th><th>Total weekly impacts</th><th>Classic</th><th>Digital</th><th>Digital %</th></tr></thead>
+      <tbody id="envImpactsTbody">
+        
+        <tr>
+          <td>Roadside (Inventory with a vehicular audience)</td>
+          <td>5,621,707,252</td>
+          <td>3,457,300,771</td>
+          <td>2,164,406,481</td>
+          <td>39%</td>
+        </tr>
+        
+        <tr>
+          <td>UndergroundStation-London</td>
+          <td>3,238,703,007</td>
+          <td>2,416,757,009</td>
+          <td>821,945,998</td>
+          <td>25%</td>
+        </tr>
+        
+        <tr>
+          <td>Shopping centres (interior)</td>
+          <td>2,044,138,721</td>
+          <td>129,465,994</td>
+          <td>1,914,672,727</td>
+          <td>94%</td>
+        </tr>
+        
+        <tr>
+          <td>Rail Station</td>
+          <td>1,314,726,985</td>
+          <td>601,497,350</td>
+          <td>713,229,635</td>
+          <td>54%</td>
+        </tr>
+        
+        <tr>
+          <td>Bus (Bus exterior)</td>
+          <td>1,070,057,459</td>
+          <td>1,070,057,459</td>
+          <td>0</td>
+          <td>0%</td>
+        </tr>
+        
+        <tr>
+          <td>Supermarket (exterior)</td>
+          <td>215,737,565</td>
+          <td>47,265,229</td>
+          <td>168,472,336</td>
+          <td>78%</td>
+        </tr>
+        
+        <tr>
+          <td>Tube carriage interior</td>
+          <td>210,425,279</td>
+          <td>210,425,279</td>
+          <td>0</td>
+          <td>0%</td>
+        </tr>
+        
+        <tr>
+          <td>Taxi (Taxi exteriors)</td>
+          <td>150,240,941</td>
+          <td>150,240,941</td>
+          <td>0</td>
+          <td>0%</td>
+        </tr>
+        
+        <tr>
+          <td>Motorway service stations</td>
+          <td>82,654,415</td>
+          <td>28,483,928</td>
+          <td>54,170,487</td>
+          <td>66%</td>
+        </tr>
+        
+        <tr>
+          <td>Shopping centre (exterior)</td>
+          <td>43,508,869</td>
+          <td>4,371,965</td>
+          <td>39,136,904</td>
+          <td>90%</td>
+        </tr>
+        
+        <tr>
+          <td>Train carriage interior</td>
+          <td>36,988,496</td>
+          <td>36,988,496</td>
+          <td>0</td>
+          <td>0%</td>
+        </tr>
+        
+        <tr>
+          <td>UndergroundStation-Glasgow</td>
+          <td>22,192,677</td>
+          <td>14,561,434</td>
+          <td>7,631,243</td>
+          <td>34%</td>
+        </tr>
+        
+        <tr>
+          <td>Tram or light railway carriage interior</td>
+          <td>20,681,571</td>
+          <td>20,681,571</td>
+          <td>0</td>
+          <td>0%</td>
+        </tr>
+        
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Cover and reach by environment</div>
+    <table>
+      <thead><tr><th>Environment</th><th>Cover %</th><th>Reach</th></tr></thead>
+      <tbody id="envReachTbody">
+        
+        <tr class="total">
+          <td>All Environments</td>
+          <td>96.94%</td>
+          <td>53,891,802</td>
+        </tr>
+        
+        <tr>
+          <td>Roadside (Inventory with a vehicular audience)</td>
+          <td>95.84%</td>
+          <td>53,275,878</td>
+        </tr>
+        
+        <tr>
+          <td>Bus (Bus exterior)</td>
+          <td>88.05%</td>
+          <td>48,948,876</td>
+        </tr>
+        
+        <tr>
+          <td>Supermarket (exterior)</td>
+          <td>25.85%</td>
+          <td>14,369,185</td>
+        </tr>
+        
+        <tr>
+          <td>Taxi (Taxi exteriors)</td>
+          <td>22.25%</td>
+          <td>12,370,265</td>
+        </tr>
+        
+        <tr>
+          <td>Rail Station</td>
+          <td>10.73%</td>
+          <td>5,964,499</td>
+        </tr>
+        
+        <tr>
+          <td>Shopping centres (interior)</td>
+          <td>10.58%</td>
+          <td>5,883,552</td>
+        </tr>
+        
+        <tr>
+          <td>Underground station</td>
+          <td>6.62%</td>
+          <td>3,680,827</td>
+        </tr>
+        
+        <tr>
+          <td>Train carriage interior</td>
+          <td>6.36%</td>
+          <td>3,536,381</td>
+        </tr>
+        
+        <tr>
+          <td>Shopping centre (exterior)</td>
+          <td>6.34%</td>
+          <td>3,524,976</td>
+        </tr>
+        
+        <tr>
+          <td>Tube carriage interior</td>
+          <td>5.94%</td>
+          <td>3,300,543</td>
+        </tr>
+        
+        <tr>
+          <td>Motorway service stations</td>
+          <td>3.92%</td>
+          <td>2,179,574</td>
+        </tr>
+        
+        <tr>
+          <td>Tram or light railway carriage interior</td>
+          <td>0.64%</td>
+          <td>356,330</td>
+        </tr>
+        
+      </tbody>
+    </table>
+  </div>
+</main>
+<footer>Route 60 (Q3 2026) · Route Research · <a href="https://www.route.org.uk/methodology.php" style="color:inherit">Methodology</a></footer>
+<script>
+function paginate(tbodyId,pageSize){const tbody=document.getElementById(tbodyId);const rows=Array.from(tbody.rows);const total=rows.length;const pages=Math.ceil(total/pageSize);let cur=0;const wrap=document.createElement('div');wrap.className='pagination';const info=document.createElement('span');info.className='pagination-info';const btns=document.createElement('div');btns.className='pagination-btns';const prev=document.createElement('button');prev.className='page-btn';prev.textContent='← Prev';const next=document.createElement('button');next.className='page-btn';next.textContent='Next →';btns.append(prev,next);wrap.append(info,btns);tbody.closest('table').after(wrap);function render(){rows.forEach((r,i)=>r.style.display=(i>=cur*pageSize&&i<(cur+1)*pageSize)?'':'none');const from=cur*pageSize+1;const to=Math.min((cur+1)*pageSize,total);info.textContent=`Showing ${from}–${to} of ${total}`;prev.disabled=cur===0;next.disabled=cur===pages-1;}prev.onclick=()=>{cur--;render();};next.onclick=()=>{cur++;render();};render();}
+paginate('envImpactsTbody',10);
+paginate('envReachTbody',10);
+const isDark=matchMedia('(prefers-color-scheme:dark)').matches;
+const gc=isDark?'rgba(255,255,255,.08)':'rgba(0,0,0,.07)';
+const tc=isDark?'rgba(255,255,255,.5)':'rgba(0,0,0,.45)';
+new Chart(document.getElementById('chartEnv'),{
+  type:'bar',
+  data:{
+    labels:["Roadside (Inventory with a vehicular audience)", "UndergroundStation-London", "Shopping centres (interior)", "Rail Station", "Bus (Bus exterior)", "Supermarket (exterior)", "Tube carriage interior", "Taxi (Taxi exteriors)", "Motorway service stations", "Shopping centre (exterior)", "Train carriage interior", "UndergroundStation-Glasgow", "Tram or light railway carriage interior"],
+    datasets:[
+      {label:'Classic',data:[3457, 2417, 129, 601, 1070, 47, 210, 150, 28, 4, 37, 15, 21],backgroundColor:'#EC098D'},
+      {label:'Digital',data:[2164, 822, 1915, 713, 0, 168, 0, 0, 54, 39, 0, 8, 0],backgroundColor:'#FFDE6C'}
+    ]
+  },
+  options:{
+    indexAxis:'y',responsive:true,maintainAspectRatio:false,
+    plugins:{legend:{display:false},tooltip:{callbacks:{label:ctx=>' '+ctx.dataset.label+': '+ctx.parsed.x.toLocaleString()+'M'}}},
+    scales:{
+      x:{stacked:true,grid:{color:gc},ticks:{color:tc,font:{size:11},callback:v=>v+'M'}},
+      y:{stacked:true,grid:{color:'transparent'},ticks:{color:tc,font:{size:11},autoSkip:false}}
+    }
+  }
+});
+</script>
+</body>
+</html>

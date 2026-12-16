@@ -1,0 +1,93 @@
+[
+  {
+    "environment": "Roadside (Inventory with a vehicular audience)",
+    "total_weekly_impacts": 5621707252,
+    "classic_impacts": 3457300771,
+    "digital_impacts": 2164406481,
+    "digital_pct": 39
+  },
+  {
+    "environment": "UndergroundStation-London",
+    "total_weekly_impacts": 3238703007,
+    "classic_impacts": 2416757009,
+    "digital_impacts": 821945998,
+    "digital_pct": 25
+  },
+  {
+    "environment": "Shopping centres (interior)",
+    "total_weekly_impacts": 2044138721,
+    "classic_impacts": 129465994,
+    "digital_impacts": 1914672727,
+    "digital_pct": 94
+  },
+  {
+    "environment": "Rail Station",
+    "total_weekly_impacts": 1314726985,
+    "classic_impacts": 601497350,
+    "digital_impacts": 713229635,
+    "digital_pct": 54
+  },
+  {
+    "environment": "Bus (Bus exterior)",
+    "total_weekly_impacts": 1070057459,
+    "classic_impacts": 1070057459,
+    "digital_impacts": 0,
+    "digital_pct": 0
+  },
+  {
+    "environment": "Supermarket (exterior)",
+    "total_weekly_impacts": 215737565,
+    "classic_impacts": 47265229,
+    "digital_impacts": 168472336,
+    "digital_pct": 78
+  },
+  {
+    "environment": "Tube carriage interior",
+    "total_weekly_impacts": 210425279,
+    "classic_impacts": 210425279,
+    "digital_impacts": 0,
+    "digital_pct": 0
+  },
+  {
+    "environment": "Taxi (Taxi exteriors)",
+    "total_weekly_impacts": 150240941,
+    "classic_impacts": 150240941,
+    "digital_impacts": 0,
+    "digital_pct": 0
+  },
+  {
+    "environment": "Motorway service stations",
+    "total_weekly_impacts": 82654415,
+    "classic_impacts": 28483928,
+    "digital_impacts": 54170487,
+    "digital_pct": 66
+  },
+  {
+    "environment": "Shopping centre (exterior)",
+    "total_weekly_impacts": 43508869,
+    "classic_impacts": 4371965,
+    "digital_impacts": 39136904,
+    "digital_pct": 90
+  },
+  {
+    "environment": "Train carriage interior",
+    "total_weekly_impacts": 36988496,
+    "classic_impacts": 36988496,
+    "digital_impacts": 0,
+    "digital_pct": 0
+  },
+  {
+    "environment": "UndergroundStation-Glasgow",
+    "total_weekly_impacts": 22192677,
+    "classic_impacts": 14561434,
+    "digital_impacts": 7631243,
+    "digital_pct": 34
+  },
+  {
+    "environment": "Tram or light railway carriage interior",
+    "total_weekly_impacts": 20681571,
+    "classic_impacts": 20681571,
+    "digital_impacts": 0,
+    "digital_pct": 0
+  }
+]

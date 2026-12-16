@@ -1,0 +1,69 @@
+{
+  "frames": {
+    "total": 374333,
+    "classic": 353527,
+    "digital": 20806
+  },
+  "weekly_impacts": 14071763228,
+  "reach": {
+    "total": 53891802,
+    "cover_pct": 96.94,
+    "digital_only": 48789816,
+    "classic_only": 53597829,
+    "digital_cover_pct": 87.77,
+    "classic_cover_pct": 96.41
+  },
+  "population": 55590969,
+  "reach_by_month": [
+    {
+      "month": "Jan",
+      "reach": 53848824
+    },
+    {
+      "month": "Feb",
+      "reach": 53864025
+    },
+    {
+      "month": "Mar",
+      "reach": 53891802
+    },
+    {
+      "month": "Apr",
+      "reach": 53873814
+    },
+    {
+      "month": "May",
+      "reach": 53890926
+    },
+    {
+      "month": "Jun",
+      "reach": 53894868
+    },
+    {
+      "month": "Jul",
+      "reach": 53893837
+    },
+    {
+      "month": "Aug",
+      "reach": 53862335
+    },
+    {
+      "month": "Sep",
+      "reach": 53889743
+    },
+    {
+      "month": "Oct",
+      "reach": 53893198
+    },
+    {
+      "month": "Nov",
+      "reach": 53909809
+    },
+    {
+      "month": "Dec",
+      "reach": 53815850
+    }
+  ],
+  "release": "Route 60",
+  "data_week": "March 2026"
+}

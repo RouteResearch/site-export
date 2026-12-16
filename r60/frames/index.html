@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Frame Explorer — Route 60</title>
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#fff;--bg2:#f5f4f0;--text:#1a1a18;--text2:#5f5e5a;--text3:#888780;--border:rgba(0,0,0,0.1);--border2:rgba(0,0,0,0.18);--accent:#378ADD;--link:#333092;--logo-filter:none;--r:8px}
+@media(prefers-color-scheme:dark){:root{--link:#9A9CCD;--logo-filter:none;--bg:#1e1e1c;--bg2:#2a2a27;--text:#f0efeb;--text2:#b4b2a9;--text3:#888780;--border:rgba(255,255,255,0.08);--border2:rgba(255,255,255,0.16)}}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.6}
+nav{background:var(--bg2);border-bottom:0.5px solid var(--border2);padding:0 2rem;display:flex;align-items:center;gap:0;position:sticky;top:0;z-index:1000;flex-wrap:wrap}
+.nav-brand{display:flex;align-items:center;gap:16px;font-size:14px;font-weight:500;padding:12px 0;margin-right:36px;color:var(--text);text-decoration:none}
+.nav-logo{height:28px;width:auto;display:block;filter:var(--logo-filter)}
+.nav-link{font-size:13px;color:var(--text2);text-decoration:none;padding:12px 14px;border-bottom:2px solid transparent;transition:color .15s}
+.nav-link:hover{color:var(--text)}
+.nav-link.active{color:var(--link);border-bottom-color:var(--link)}
+main{max-width:1100px;margin:0 auto;padding:2rem 1.5rem 4rem}
+h1{font-size:22px;font-weight:500;margin-bottom:4px}
+.subtitle{font-size:13px;color:var(--text2);margin-bottom:2rem}
+.section{margin-bottom:2rem}
+.section-title{font-size:12px;font-weight:500;color:var(--text2);text-transform:uppercase;letter-spacing:.05em;margin-bottom:12px}
+.data-links{display:flex;gap:12px;margin-bottom:1.5rem;flex-wrap:wrap}
+.data-link{font-size:12px;color:var(--link);text-decoration:none;font-family:monospace;background:var(--bg2);padding:4px 10px;border-radius:var(--r)}
+.data-link:hover{text-decoration:underline}
+
+/* Filters */
+.filters-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
+.filter-group label{display:block;font-size:11px;color:var(--text2);margin-bottom:4px;font-weight:500;text-transform:uppercase;letter-spacing:.04em}
+.filter-group select{width:100%;font-size:13px;padding:6px 8px;border-radius:var(--r);border:0.5px solid var(--border2);background:var(--bg2);color:var(--text);cursor:pointer}
+
+/* KPIs */
+.kpi-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:2rem}
+.kpi{background:var(--bg2);border-radius:var(--r);padding:14px 16px}
+.kpi-label{font-size:12px;color:var(--text2);margin-bottom:4px}
+.kpi-val{font-size:26px;font-weight:500}
+
+/* Map */
+.legend-row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:10px;font-size:12px;color:var(--text2)}
+.legend-sq{width:10px;height:10px;border-radius:2px;display:inline-block;margin-right:4px;vertical-align:middle}
+#map-wrap{position:relative}
+#map{height:500px;border-radius:var(--r);border:0.5px solid var(--border2);overflow:hidden}
+.note{font-size:11px;color:var(--text3);margin-top:8px}
+
+#frame-tooltip{position:absolute;display:none;z-index:10;pointer-events:none;background:#fff;color:#1a1a18;border-radius:var(--r);box-shadow:0 4px 16px rgba(0,0,0,.25);padding:10px 14px;font-size:13px;min-width:200px}
+#frame-tooltip .ft-row{display:flex;justify-content:space-between;gap:16px;padding:3px 0}
+#frame-tooltip .ft-row+.ft-row{border-top:0.5px solid rgba(0,0,0,.1)}
+#frame-tooltip .ft-label{font-weight:600;white-space:nowrap}
+#frame-tooltip .ft-value{color:#48473f;text-align:right}
+
+/* Table */
+.table-nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;font-size:13px;color:var(--text2)}
+.table-nav-btns{display:flex;gap:8px}
+.table-nav-btns button{font-size:12px;padding:4px 12px;border-radius:var(--r);border:0.5px solid var(--border2);background:var(--bg2);color:var(--text);cursor:pointer}
+.table-nav-btns button:disabled{opacity:.35;cursor:default}
+.table-nav-btns button:not(:disabled):hover{background:var(--bg)}
+.table-wrap{overflow-x:auto}
+table{table-layout:fixed;border-collapse:collapse;font-size:12px}
+thead tr{border-bottom:0.5px solid var(--border2)}
+th{text-align:left;padding:7px 8px;font-weight:500;color:var(--text2);font-size:11px;white-space:nowrap;position:relative;overflow:hidden;text-overflow:ellipsis}
+th:last-child{text-align:right}
+.col-resizer{position:absolute;top:0;right:0;bottom:0;width:6px;cursor:col-resize;user-select:none;touch-action:none}
+.col-resizer:hover,.col-resizer.resizing{background:var(--accent)}
+td{padding:7px 8px;color:var(--text2);border-bottom:0.5px solid var(--border);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+td:last-child{text-align:right}
+
+/* Loading */
+#loading{padding:3rem 0;text-align:center;color:var(--text2);font-size:14px}
+.spinner{display:inline-block;width:20px;height:20px;border:2px solid var(--border2);border-top-color:var(--accent);border-radius:50%;animation:spin .7s linear infinite;margin-right:10px;vertical-align:middle}
+@keyframes spin{to{transform:rotate(360deg)}}
+#content{display:none}
+
+footer{border-top:0.5px solid var(--border);padding:1.5rem;font-size:12px;color:var(--text3);text-align:center}
+</style>
+</head>
+<body>
+<div 
+  style="background:#ec098d;color:#fff;padding:10px 16px;font:600 15px/1.4 sans-serif;text-align:center">This 
+  is Route 60 (Q3 2026), kept for reference. <a href="https://route.org.uk/data/"
+  style="color:#fff;text-decoration:underline">See the latest release</a></div>
+<nav>
+  <a class="nav-brand" href="../index.html"><img class="nav-logo" src="../assets/route_pink_logo.png" alt="Route">Route 60</a>
+  <a class="nav-link" href="../index.html">Overview</a>
+  <a class="nav-link" href="../environment/index.html">Environment</a>
+  <a class="nav-link" href="../region/index.html">Region</a>
+  <a class="nav-link" href="../region-x-environment/index.html">Env × Region</a>
+  <a class="nav-link" href="../conurbation/index.html">Conurbation</a>
+  <a class="nav-link" href="../media-owner/index.html">Media Owner</a>
+  <a class="nav-link active" href="index.html">Frames</a>
+  <a class="nav-link" href="../planning-summary/index.html">Key Stats</a>
+  <a class="nav-link" href="https://www.route.org.uk" style="margin-left:auto">route.org.uk ↗</a>
+</nav>
+<main>
+  <h1>Frame Explorer</h1>
+  <p class="subtitle">All Route 60 frames with location. Data: week in March 2026 · GB adults 15+</p>
+
+  <div class="data-links">
+    <a class="data-link" href="../data/frames.csv">frames.csv</a>
+  </div>
+
+  <div id="loading"><span class="spinner"></span>Loading frame data (~2 MB)…</div>
+
+  <div id="content">
+    <div class="section">
+      <div class="section-title">Filters</div>
+      <div class="filters-grid">
+        <div class="filter-group"><label>Frame type</label><select id="f-ft"></select></div>
+        <div class="filter-group"><label>Region</label><select id="f-reg"></select></div>
+        <div class="filter-group"><label>Conurbation</label><select id="f-conurb"></select></div>
+        <div class="filter-group"><label>Environment</label><select id="f-env"></select></div>
+        <div class="filter-group"><label>POI</label><select id="f-poi"></select></div>
+        <div class="filter-group"><label>Media owner</label><select id="f-owner"></select></div>
+        <div class="filter-group"><label>Postal district</label><select id="f-pd"></select></div>
+      </div>
+    </div>
+
+    <div class="kpi-row">
+      <div class="kpi"><div class="kpi-label">Frames</div><div class="kpi-val" id="kpi-frames">—</div></div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Frame locations</div>
+      <div class="legend-row">
+        <span><span class="legend-sq" style="background:#EC098D"></span>Classic</span>
+        <span><span class="legend-sq" style="background:#FFDE6C"></span>Digital</span>
+      </div>
+      <div id="map-wrap">
+        <div id="map"></div>
+        <div id="frame-tooltip"></div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Frame data</div>
+      <div class="table-nav">
+        <span id="table-info"></span>
+        <div class="table-nav-btns">
+          <button id="btn-prev" disabled>← Prev</button>
+          <button id="btn-next" disabled>Next →</button>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <colgroup>
+            <col style="width:110px">
+            <col style="width:70px">
+            <col style="width:100px">
+            <col style="width:120px">
+            <col style="width:200px">
+            <col style="width:130px">
+            <col style="width:150px">
+            <col style="width:100px">
+          </colgroup>
+          <thead>
+            <tr>
+              <th>Frame ID<div class="col-resizer"></div></th>
+              <th>Type<div class="col-resizer"></div></th>
+              <th>Region<div class="col-resizer"></div></th>
+              <th>Conurbation<div class="col-resizer"></div></th>
+              <th>Environment<div class="col-resizer"></div></th>
+              <th>POI<div class="col-resizer"></div></th>
+              <th>Media owner<div class="col-resizer"></div></th>
+              <th>Postal district<div class="col-resizer"></div></th>
+            </tr>
+          </thead>
+          <tbody id="tbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</main>
+<footer>Route 60 (Q3 2026) · Route Research · <a href="https://www.route.org.uk/methodology.php" style="color:inherit">Methodology</a></footer>
+
+<script>
+const PAGE_SIZE = 10;
+
+const FILTERS = [
+  { id: 'f-ft',    col: 'FrameTypeClassicDigital', nullLabel: null },
+  { id: 'f-reg',   col: 'BarbRegion_Name',         nullLabel: null },
+  { id: 'f-conurb',col: 'Conurbation_Name',        nullLabel: 'No conurbation' },
+  { id: 'f-env',   col: 'EnvironmentDescription',  nullLabel: null },
+  { id: 'f-poi',   col: 'POI',                     nullLabel: 'No POI' },
+  { id: 'f-owner', col: 'MediaOwnerName',           nullLabel: null, alpha: true },
+  { id: 'f-pd',    col: 'Postal_District',          nullLabel: null },
+];
+
+let ALL = [], filtered = [], page = 0;
+let mapPoints = [], mapListenersBound = false;
+
+async function init() {
+  // frames.json, not frames.csv: route.org.uk compresses .json but not .csv
+  // (~2 MB over the wire instead of ~39 MB). frames.csv stays as the download link.
+  // ?v= + no-cache stops browsers keeping last release's copy.
+  const resp = await fetch('../data/frames.json?v=60', { cache: 'no-cache' });
+  if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+  const data = await resp.json();
+
+  // Rebuild the row objects the rest of the page expects: blank text as '',
+  // FrameID as text, Latitude/Longitude as numbers.
+  const cols = data.columns;
+  ALL = data.rows.map(row => {
+    const r = {};
+    cols.forEach((c, i) => {
+      const v = row[i];
+      r[c] = (c === 'Latitude' || c === 'Longitude') ? v : (v == null ? '' : String(v));
+    });
+    return r;
+  });
+
+  // Populate dropdowns — sorted by frequency desc so most common value is first
+  FILTERS.forEach(f => {
+    const counts = {};
+    ALL.forEach(r => { const v = r[f.col] ?? ''; counts[v] = (counts[v] || 0) + 1; });
+    const vals = f.alpha
+      ? Object.keys(counts).sort((a, b) => a.localeCompare(b))
+      : Object.keys(counts).sort((a, b) => counts[b] - counts[a]);
+    const sel = document.getElementById(f.id);
+    const allOpt = new Option('All', '__ALL__');
+    sel.add(allOpt);
+    vals.forEach(v => {
+      const label = v === '' ? (f.nullLabel || '—') : v;
+      sel.add(new Option(label, v));
+    });
+  });
+
+  // Default: first real media owner in the alphabetically sorted list (skip 'All' and blank)
+  const ownerSel = document.getElementById('f-owner');
+  const firstOwnerIdx = Array.from(ownerSel.options).findIndex(o => o.value !== '__ALL__' && o.value !== '');
+  if (firstOwnerIdx > -1) ownerSel.selectedIndex = firstOwnerIdx;
+
+  FILTERS.forEach(f => document.getElementById(f.id).addEventListener('change', applyFilters));
+  document.getElementById('btn-prev').addEventListener('click', () => { page--; renderTable(); });
+  document.getElementById('btn-next').addEventListener('click', () => { page++; renderTable(); });
+  window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', renderMap);
+
+  document.getElementById('loading').style.display = 'none';
+  document.getElementById('content').style.display = 'block';
+
+  applyFilters();
+}
+
+function applyFilters() {
+  const state = {};
+  FILTERS.forEach(f => {
+    const v = document.getElementById(f.id).value;
+    state[f.col] = v === '__ALL__' ? null : v;
+  });
+
+  // Rebuild each dropdown using only values that exist given all OTHER active filters
+  FILTERS.forEach(f => {
+    const sel = document.getElementById(f.id);
+    const currentVal = state[f.col];
+
+    const subset = ALL.filter(r =>
+      FILTERS.every(g => g.col === f.col || state[g.col] === null || (r[g.col] ?? '') === state[g.col])
+    );
+
+    const counts = {};
+    subset.forEach(r => { const v = r[f.col] ?? ''; counts[v] = (counts[v] || 0) + 1; });
+    const vals = f.alpha
+      ? Object.keys(counts).sort((a, b) => a.localeCompare(b))
+      : Object.keys(counts).sort((a, b) => counts[b] - counts[a]);
+
+    sel.innerHTML = '';
+    sel.add(new Option('All', '__ALL__'));
+    vals.forEach(v => {
+      const label = v === '' ? (f.nullLabel || '—') : v;
+      sel.add(new Option(label, v));
+    });
+
+    if (currentVal !== null && counts.hasOwnProperty(currentVal)) {
+      sel.value = currentVal;
+    } else if (currentVal !== null) {
+      state[f.col] = null;
+    }
+  });
+
+  filtered = ALL.filter(r =>
+    FILTERS.every(f => state[f.col] === null || (r[f.col] ?? '') === state[f.col])
+  );
+
+  renderKPIs();
+  renderMap();
+  page = 0;
+  renderTable();
+}
+
+function renderKPIs() {
+  const ids = new Set();
+  filtered.forEach(r => { ids.add(r.FrameID); });
+  document.getElementById('kpi-frames').textContent = ids.size.toLocaleString();
+}
+
+// Fits a lat/lon bounding box into a mapWidthPx x mapHeightPx viewport, returning a zoom level in
+// the standard web-mercator 256px-tile convention (used by Mapbox GL / MapLibre, which the "map"
+// trace renders with). Adapted from the well-known Google Maps "getBoundsZoomLevel" formula so it
+// accounts for the viewport's aspect ratio and longitude's cos(latitude) shrinkage — unlike a plain
+// max(latSpan, lonSpan) heuristic, this can't pick a zoom that leaves far-apart points off-screen.
+function fitBoundsZoom(bounds, mapWidthPx, mapHeightPx) {
+  const WORLD_DIM = 256;
+  const MIN_ZOOM = 2;
+  const MAX_ZOOM = 15;
+  const MIN_FRACTION = 1e-4; // guards against log(0) when every point shares one exact coordinate
+  const PAD = 0.85; // shrink the effective viewport so points sit inside the edges, not flush against them
+
+  const latRad = lat => {
+    const sin = Math.sin(lat * Math.PI / 180);
+    return Math.log((1 + sin) / (1 - sin)) / 2;
+  };
+
+  const latFraction = Math.max((latRad(bounds.maxLat) - latRad(bounds.minLat)) / Math.PI, MIN_FRACTION);
+  const lonFraction = Math.max((bounds.maxLon - bounds.minLon) / 360, MIN_FRACTION);
+  const zoomFor = (pxDim, fraction) => Math.log2((pxDim * PAD) / WORLD_DIM / fraction);
+
+  return Math.min(Math.max(Math.min(zoomFor(mapHeightPx, latFraction), zoomFor(mapWidthPx, lonFraction)), MIN_ZOOM), MAX_ZOOM);
+}
+
+// Map basemap follows system light/dark mode, same as the page's CSS custom properties.
+function mapStyle() {
+  return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'carto-darkmatter' : 'carto-positron';
+}
+
+function renderMap() {
+  const pts = filtered.filter(r => Number.isFinite(r.Latitude) && Number.isFinite(r.Longitude));
+  mapPoints = pts;
+
+  let centerLat = 54.5, centerLon = -2, zoom = 5;
+  if (pts.length > 0) {
+    let minLat = Infinity, maxLat = -Infinity, minLon = Infinity, maxLon = -Infinity;
+    for (const r of pts) {
+      if (r.Latitude < minLat) minLat = r.Latitude;
+      if (r.Latitude > maxLat) maxLat = r.Latitude;
+      if (r.Longitude < minLon) minLon = r.Longitude;
+      if (r.Longitude > maxLon) maxLon = r.Longitude;
+    }
+    centerLat = (minLat + maxLat) / 2;
+    centerLon = (minLon + maxLon) / 2;
+    const mapDiv = document.getElementById('map');
+    zoom = fitBoundsZoom(
+      { minLat, maxLat, minLon, maxLon },
+      mapDiv.clientWidth || 800,
+      mapDiv.clientHeight || 500
+    );
+  }
+
+  Plotly.react('map', [{
+    type: 'scattermap',
+    mode: 'markers',
+    lat: pts.map(r => r.Latitude),
+    lon: pts.map(r => r.Longitude),
+    hoverinfo: 'none',
+    marker: {
+      size: 8,
+      color: pts.map(r => r.FrameTypeClassicDigital === 'Digital' ? '#FFDE6C' : '#EC098D'),
+      opacity: 0.7,
+    },
+  }], {
+    map: { style: mapStyle(), center: { lat: centerLat, lon: centerLon }, zoom },
+    margin: { t: 0, r: 0, b: 0, l: 0 },
+    paper_bgcolor: 'transparent',
+  }, { responsive: true }).then(gd => {
+    if (!mapListenersBound) {
+      bindMapHover(gd);
+      mapListenersBound = true;
+    }
+  });
+}
+
+function bindMapHover(gd) {
+  const tooltip = document.getElementById('frame-tooltip');
+  const wrap = document.getElementById('map-wrap');
+
+  gd.on('plotly_hover', (e) => {
+    const pt = e.points && e.points[0];
+    const r = pt && mapPoints[pt.pointIndex];
+    if (!r || !pt.bbox) return;
+
+    tooltip.innerHTML = `
+      <div class="ft-row"><span class="ft-label">Frame ID</span><span class="ft-value">${r.FrameID}</span></div>
+      <div class="ft-row"><span class="ft-label">Media Owner</span><span class="ft-value">${r.MediaOwnerName || '—'}</span></div>
+      <div class="ft-row"><span class="ft-label">Environment</span><span class="ft-value">${r.EnvironmentDescription || '—'}</span></div>
+      <div class="ft-row"><span class="ft-label">Frame Type</span><span class="ft-value">${r.FrameTypeClassicDigital || '—'}</span></div>
+    `;
+
+    // bbox is the marker's pixel position relative to the map div (map-wrap has no offset from it)
+    const px = (pt.bbox.x0 + pt.bbox.x1) / 2;
+    const py = (pt.bbox.y0 + pt.bbox.y1) / 2;
+
+    const rect = wrap.getBoundingClientRect();
+    tooltip.style.visibility = 'hidden';
+    tooltip.style.display = 'block';
+    const tw = tooltip.offsetWidth, th = tooltip.offsetHeight;
+
+    let left = px + 14;
+    let top = py + 14;
+    if (left + tw > rect.width) left = px - tw - 14;
+    if (top + th > rect.height) top = py - th - 14;
+
+    tooltip.style.left = Math.max(0, left) + 'px';
+    tooltip.style.top = Math.max(0, top) + 'px';
+    tooltip.style.visibility = 'visible';
+  });
+
+  gd.on('plotly_unhover', () => { tooltip.style.display = 'none'; });
+}
+
+function renderTable() {
+  const start = page * PAGE_SIZE;
+  const end = Math.min(start + PAGE_SIZE, filtered.length);
+
+  document.getElementById('tbody').innerHTML = filtered.slice(start, end).map(r => `<tr>
+    <td title="${r.FrameID}">${r.FrameID}</td>
+    <td>${r.FrameTypeClassicDigital}</td>
+    <td>${r.BarbRegion_Name || '—'}</td>
+    <td>${r.Conurbation_Name || 'No conurbation'}</td>
+    <td>${r.EnvironmentDescription || '—'}</td>
+    <td>${r.POI || 'No POI'}</td>
+    <td>${r.MediaOwnerName || '—'}</td>
+    <td>${r.Postal_District || '—'}</td>
+  </tr>`).join('');
+
+  document.getElementById('table-info').textContent =
+    filtered.length === 0
+      ? 'No frames match the selected filters'
+      : `Showing ${(start + 1).toLocaleString()}–${end.toLocaleString()} of ${filtered.length.toLocaleString()} frames`;
+
+  document.getElementById('btn-prev').disabled = page === 0;
+  document.getElementById('btn-next').disabled = end >= filtered.length;
+}
+
+function initColumnResize() {
+  const table = document.querySelector('.table-wrap table');
+  const cols = table.querySelectorAll('colgroup col');
+  const MIN_WIDTH = 50;
+  table.querySelectorAll('th').forEach((th, i) => {
+    const resizer = th.querySelector('.col-resizer');
+    resizer.addEventListener('mousedown', e => {
+      e.preventDefault();
+      const startX = e.pageX;
+      const startWidth = cols[i].getBoundingClientRect().width;
+      resizer.classList.add('resizing');
+      const onMove = e2 => {
+        cols[i].style.width = Math.max(MIN_WIDTH, startWidth + (e2.pageX - startX)) + 'px';
+      };
+      const onUp = () => {
+        resizer.classList.remove('resizing');
+        document.removeEventListener('mousemove', onMove);
+        document.removeEventListener('mouseup', onUp);
+      };
+      document.addEventListener('mousemove', onMove);
+      document.addEventListener('mouseup', onUp);
+    });
+  });
+}
+initColumnResize();
+
+init().catch(err => {
+  document.getElementById('loading').innerHTML =
+    `<p style="color:var(--text2)">Failed to load frame data: ${err.message}.<br>This page requires a web server — open via <code>python3 -m http.server 8000</code>.</p>`;
+});
+</script>
+</body>
+</html>
